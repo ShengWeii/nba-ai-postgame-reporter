@@ -1,0 +1,206 @@
+{
+  "game_id": "0022600351",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-18T12:14:17+00:00",
+  "text": "# Nesmith 外線發威、Zubac 撐起籃下，溜馬靠第2節拉開勝負\n\n## 賽事總結\n\n印第安納溜馬在主場以 122 比 108 擊敗底特律活塞。這場球的轉折很清楚：活塞開局稍占上風，但溜馬在第2節接手比賽，之後沒有讓對手翻回來。\n\n溜馬第2節攻下 41 分，單節贏了 12 分，是全場差距最大的1節。下半場溜馬每節得分也都高於活塞，讓前面累積的優勢維持到終場。\n\n## 勝負關鍵\n\n1. **外線把握度更好**  \n   溜馬三分球（在三分線外出手、投進可得 3 分）的命中率為 45.5%，活塞則是 36.1%。從數據來看，溜馬的外線出手更能換成得分，這是雙方進攻效率的重要差別。\n\n2. **搶回球權，延續進攻**  \n   溜馬二次進攻得分（搶到己方投失的球後，延續進攻取得的分數）有 19 分，活塞為 12 分。這代表溜馬即使首次出手沒進，仍能靠後續機會補上分數，不必每次都仰賴首波進攻。\n\n3. **把對手失誤變成分數**  \n   活塞出現 16 次失誤（因掉球或違例等情況失去進攻球權），溜馬則拿到 21 分失誤轉換得分（利用對手失誤取得球權後得到的分數）。活塞不只少了出手機會，也讓溜馬獲得額外得分來源。\n\n## 關鍵球員\n\nAaron Nesmith 是溜馬最亮眼的得分點，拿下 32 分，三分球 8 投 6 中。他不只是得分多，外線把握度也出色，讓溜馬的遠距離進攻更有威脅。\n\nIvica Zubac 貢獻 28 分、16 籃板（接住雙方投籃未進的球），在得分與球權爭奪上都有份量。溜馬不只靠外線，他在籃下的產出同樣重要。\n\n活塞方面，Daniss Jenkins 拿下全隊最高的 23 分，三分球 9 投 5 中，是球隊主要的得分支撐。不過，他的外線表現仍不足以抵銷活塞在其他環節的落差。\n\n## 數據亮點\n\n溜馬罰球（站上罰球線、沒有防守者直接干擾的出手）命中率達 95.8%，活塞為 71.4%。這些機會能否穩穩收下，也是雙方拉開差距的重要細節。\n\n活塞並非毫無優勢，阻攻（將對手的投籃出手擋下）有 11 次，溜馬則是 6 次。但擋下投籃不等於整體防守都占上風，溜馬仍透過外線與延續進攻取得足夠分數。\n\n## 結語\n\n這場比賽可以簡單理解為：溜馬靠第2節建立優勢，再用更準的外線、罰球與更多延續進攻得分守住成果。活塞有 Jenkins 的火力，也有阻攻表現，但整體得分機會的掌握，仍是溜馬做得更好。",
+  "check": {
+    "total": 23,
+    "confirmed": 23,
+    "found": 0,
+    "review": 0,
+    "items": [
+      {
+        "number": "122",
+        "status": "confirmed",
+        "reason": "",
+        "context": "印第安納溜馬在主場以 122 比 108 擊敗底特律活塞",
+        "start": 58,
+        "end": 61
+      },
+      {
+        "number": "108",
+        "status": "confirmed",
+        "reason": "",
+        "context": "印第安納溜馬在主場以 122 比 108 擊敗底特律活塞。",
+        "start": 64,
+        "end": 67
+      },
+      {
+        "number": "41",
+        "status": "confirmed",
+        "reason": "",
+        "context": "溜馬第2節攻下 41 分，單節贏了 12 分，是",
+        "start": 128,
+        "end": 130
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "溜馬第2節攻下 41 分，單節贏了 12 分，是全場差距最大的1節。",
+        "start": 138,
+        "end": 140
+      },
+      {
+        "number": "1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "單節贏了 12 分，是全場差距最大的1節。",
+        "start": 151,
+        "end": 152
+      },
+      {
+        "number": "45.5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "出手、投進可得 3 分）的命中率為 45.5%，活塞則是 36.1%。",
+        "start": 244,
+        "end": 248
+      },
+      {
+        "number": "36.1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）的命中率為 45.5%，活塞則是 36.1%。",
+        "start": 255,
+        "end": 259
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投失的球後，延續進攻取得的分數）有 19 分，活塞為 12 分。",
+        "start": 350,
+        "end": 352
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "攻取得的分數）有 19 分，活塞為 12 分。",
+        "start": 359,
+        "end": 361
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "活塞出現 16 次失誤（因掉球或違例等情況",
+        "start": 431,
+        "end": 433
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "例等情況失去進攻球權），溜馬則拿到 21 分失誤轉換得分（利用對手失",
+        "start": 461,
+        "end": 463
+      },
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ith 是溜馬最亮眼的得分點，拿下 32 分，三分球 8 投 6 中",
+        "start": 553,
+        "end": 555
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "眼的得分點，拿下 32 分，三分球 8 投 6 中。",
+        "start": 562,
+        "end": 563
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "點，拿下 32 分，三分球 8 投 6 中。",
+        "start": 566,
+        "end": 567
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Ivica Zubac 貢獻 28 分、16 籃板（接住雙方投",
+        "start": 618,
+        "end": 620
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ica Zubac 貢獻 28 分、16 籃板（接住雙方投籃未進的球",
+        "start": 623,
+        "end": 625
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "s Jenkins 拿下全隊最高的 23 分，三分球 9 投 5 中",
+        "start": 705,
+        "end": 707
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "拿下全隊最高的 23 分，三分球 9 投 5 中，是球隊主要的得",
+        "start": 714,
+        "end": 715
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "隊最高的 23 分，三分球 9 投 5 中，是球隊主要的得分支撐。",
+        "start": 718,
+        "end": 719
+      },
+      {
+        "number": "95.8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "沒有防守者直接干擾的出手）命中率達 95.8%，活塞為 71.4%。",
+        "start": 799,
+        "end": 803
+      },
+      {
+        "number": "71.4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "出手）命中率達 95.8%，活塞為 71.4%。",
+        "start": 809,
+        "end": 813
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "勢，阻攻（將對手的投籃出手擋下）有 11 次，溜馬則是 6 次。",
+        "start": 867,
+        "end": 869
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃出手擋下）有 11 次，溜馬則是 6 次。",
+        "start": 877,
+        "end": 878
+      }
+    ]
+  },
+  "usage": {
+    "input": 3733,
+    "output": 956
+  },
+  "draft": null,
+  "cost_usd": 0.017026
+}

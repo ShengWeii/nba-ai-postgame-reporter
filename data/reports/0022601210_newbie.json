@@ -1,0 +1,432 @@
+{
+  "game_id": "0022601210",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-15T02:38:10+00:00",
+  "text": "# 湖人末節翻盤！替補火力成為擊敗雷霆的關鍵\n\n## 賽事總結\n\n這場比賽的領先位置換來換去，湖人最終以 117 比 113 擊敗雷霆。全場出現 24 次領先易手，雙方都沒能輕鬆掌握局面，勝負直到末節才分出來。\n\n雷霆在第3節結束時還領先 2 分，但湖人第4節拿下 33 分，雷霆則得到 27 分。從數據來看，湖人最後1節的得分表現，是翻轉結果的直接關鍵。\n\n## 勝負關鍵\n\n1. **末節得分接上，湖人完成逆轉**  \n   湖人第3節只得到 23 分，第4節的得分表現明顯回升，單節贏了雷霆 6 分。這場雙方始終接近的比賽，湖人在最後1節取得優勢，成為決定勝負的轉折。\n\n2. **替補提供更充足的支援**  \n   湖人替補得分（非先發球員貢獻的分數）達到 44 分，雷霆為 35 分。湖人在這項多出 9 分，讓得分來源不只集中在主力身上，也是這場險勝不能忽略的支撐。\n\n3. **外線不只看準度，也要看進球數**  \n   雷霆三分球（在三分線外出手，投進可得 3 分）的命中率較高，但湖人投進 17 球，雷霆投進 14 球。湖人靠更多外線進球，取得這個項目的得分優勢。\n\n## 關鍵球員\n\n湖人球員 Luka Dončić 個人拿下 27 分、10 籃板（搶下投籃未進的球），兼顧得分與球權回收。Austin Reaves 貢獻 26 分，讓湖人的主要得分來源有穩定支撐。\n\nZiaire Williams 是湖人替補的重要亮點。他攻下 17 分，三分球 7 投 5 中，外線把握度相當出色，讓替補支援不只是帳面上的優勢。\n\n雷霆則由 Shai Gilgeous-Alexander 拿下 23 分、13 助攻（傳球後直接幫助隊友得分），除了自己取分，也串起隊友的進攻。\n\n## 數據亮點\n\n雷霆禁區得分（靠近籃框的禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷霆在籃框附近取得更多分數。不過，這項優勢仍不足以換成勝利。\n\n湖人整體投籃命中率為 48.8%，雷霆則是 44.7%。把外線以外的出手也算進來看，湖人的整體進球效率更好，這比只看三分準度更能看出全貌。\n\n## 結語\n\n這場不是雷霆沒有強項，而是湖人在末節得分、替補支援與外線進球數上交出更有利的表現。對剛開始看球的朋友來說，這也是很好的例子：單項數據領先，不代表就能拿下比賽，還要看各項優勢如何反映在最後比分上。",
+  "check": {
+    "total": 25,
+    "confirmed": 20,
+    "found": 5,
+    "review": 0,
+    "items": [
+      {
+        "number": "117",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比賽的領先位置換來換去，湖人最終以 117 比 113 擊敗雷霆。",
+        "start": 53,
+        "end": 56
+      },
+      {
+        "number": "113",
+        "status": "confirmed",
+        "reason": "",
+        "context": "置換來換去，湖人最終以 117 比 113 擊敗雷霆。",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "number": "24",
+        "status": "found",
+        "reason": "",
+        "context": "全場出現 24 次領先易手，雙方都沒能輕鬆",
+        "start": 73,
+        "end": 75
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆在第3節結束時還領先 2 分，但湖人第4節拿下 33",
+        "start": 120,
+        "end": 121
+      },
+      {
+        "number": "33",
+        "status": "confirmed",
+        "reason": "",
+        "context": "時還領先 2 分，但湖人第4節拿下 33 分，雷霆則得到 27 分。",
+        "start": 133,
+        "end": 135
+      },
+      {
+        "number": "27",
+        "status": "confirmed",
+        "reason": "",
+        "context": "人第4節拿下 33 分，雷霆則得到 27 分。",
+        "start": 144,
+        "end": 146
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "湖人第3節只得到 23 分，第4節的得分表現明顯回",
+        "start": 224,
+        "end": 226
+      },
+      {
+        "number": "6",
+        "status": "found",
+        "reason": "",
+        "context": "節的得分表現明顯回升，單節贏了雷霆 6 分。",
+        "start": 249,
+        "end": 250
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "補得分（非先發球員貢獻的分數）達到 44 分，雷霆為 35 分。",
+        "start": 333,
+        "end": 335
+      },
+      {
+        "number": "35",
+        "status": "confirmed",
+        "reason": "",
+        "context": "貢獻的分數）達到 44 分，雷霆為 35 分。",
+        "start": 342,
+        "end": 344
+      },
+      {
+        "number": "9",
+        "status": "found",
+        "reason": "",
+        "context": "湖人在這項多出 9 分，讓得分來源不只集中在主",
+        "start": 355,
+        "end": 356
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "3 分）的命中率較高，但湖人投進 17 球，雷霆投進 14 球。",
+        "start": 453,
+        "end": 455
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "高，但湖人投進 17 球，雷霆投進 14 球。",
+        "start": 463,
+        "end": 465
+      },
+      {
+        "number": "27",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Luka Dončić 個人拿下 27 分、10 籃板（搶下投籃未",
+        "start": 523,
+        "end": 525
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Dončić 個人拿下 27 分、10 籃板（搶下投籃未進的球），",
+        "start": 528,
+        "end": 530
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Austin Reaves 貢獻 26 分，讓湖人的主要得分來源有",
+        "start": 571,
+        "end": 573
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "他攻下 17 分，三分球 7 投 5 中",
+        "start": 625,
+        "end": 627
+      },
+      {
+        "number": "7",
+        "status": "found",
+        "reason": "",
+        "context": "他攻下 17 分，三分球 7 投 5 中，外線把握度相當",
+        "start": 634,
+        "end": 635
+      },
+      {
+        "number": "5",
+        "status": "found",
+        "reason": "",
+        "context": "他攻下 17 分，三分球 7 投 5 中，外線把握度相當出色，讓",
+        "start": 638,
+        "end": 639
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "eous-Alexander 拿下 23 分、13 助攻（傳球後直接",
+        "start": 701,
+        "end": 703
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Alexander 拿下 23 分、13 助攻（傳球後直接幫助隊友得",
+        "start": 706,
+        "end": 708
+      },
+      {
+        "number": "56",
+        "status": "confirmed",
+        "reason": "",
+        "context": "靠近籃框的禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷",
+        "start": 777,
+        "end": 779
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷霆在籃框附",
+        "start": 782,
+        "end": 784
+      },
+      {
+        "number": "48.8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "湖人整體投籃命中率為 48.8%，雷霆則是 44.7%。",
+        "start": 835,
+        "end": 839
+      },
+      {
+        "number": "44.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投籃命中率為 48.8%，雷霆則是 44.7%。",
+        "start": 846,
+        "end": 850
+      }
+    ]
+  },
+  "usage": {
+    "input": 8047,
+    "output": 1713
+  },
+  "draft": {
+    "text": "# 湖人末節翻盤！替補火力成為擊敗雷霆的關鍵\n\n## 賽事總結\n\n這場比賽的領先位置換來換去，湖人最終以 117 比 113 擊敗雷霆。全場出現 24 次領先易手，雙方都沒能輕鬆掌握局面，勝負直到末節才分出來。\n\n雷霆在第3節結束時還領先 2 分，但湖人第4節拿下 33 分，雷霆則得到 27 分。從數據來看，湖人最後1節的得分表現，是翻轉結果的直接關鍵。\n\n## 勝負關鍵\n\n1. **末節得分接上，湖人完成逆轉**  \n   湖人第3節只得到 23 分，第4節的得分表現明顯回升，單節贏了雷霆 6 分。這場雙方始終接近的比賽，湖人在最後1節取得優勢，成為決定勝負的轉折。\n\n2. **替補提供更充足的支援**  \n   湖人替補得分（非先發球員貢獻的分數）達到 44 分，雷霆為 35 分。湖人在這項多出 9 分，讓得分來源不只集中在主力身上，也是這場險勝不能忽略的支撐。\n\n3. **外線不只看準度，也要看進球數**  \n   雷霆三分球（在三分線外出手，投進可得 3 分）的命中率較高，但湖人投進 17 球，雷霆投進 14 球。湖人靠更多外線進球，取得這個項目的得分優勢。\n\n## 關鍵球員\n\nLuka Dončić 為湖人拿下 27 分、10 籃板（搶下投籃未進的球），兼顧得分與球權回收。Austin Reaves 貢獻 26 分，讓湖人的主要得分來源有穩定支撐。\n\nZiaire Williams 是湖人替補的重要亮點。他攻下 17 分，三分球 7 投 5 中，外線把握度相當出色，讓替補支援不只是帳面上的優勢。\n\n雷霆則由 Shai Gilgeous-Alexander 拿下 23 分、13 助攻（傳球後直接幫助隊友得分），除了自己取分，也串起隊友的進攻。\n\n## 數據亮點\n\n雷霆禁區得分（靠近籃框的禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷霆在籃框附近取得更多分數。不過，這項優勢仍不足以換成勝利。\n\n湖人整體投籃命中率為 48.8%，雷霆則是 44.7%。把外線以外的出手也算進來看，湖人的整體進球效率更好，這比只看三分準度更能看出全貌。\n\n## 結語\n\n這場不是雷霆沒有強項，而是湖人在末節得分、替補支援與外線進球數上交出更有利的表現。對剛開始看球的朋友來說，這也是很好的例子：單項數據領先，不代表就能拿下比賽，還要看各項優勢如何反映在最後比分上。",
+    "check": {
+      "total": 25,
+      "confirmed": 19,
+      "found": 5,
+      "review": 1,
+      "items": [
+        {
+          "number": "117",
+          "status": "confirmed",
+          "reason": "",
+          "context": "比賽的領先位置換來換去，湖人最終以 117 比 113 擊敗雷霆。",
+          "start": 53,
+          "end": 56
+        },
+        {
+          "number": "113",
+          "status": "confirmed",
+          "reason": "",
+          "context": "置換來換去，湖人最終以 117 比 113 擊敗雷霆。",
+          "start": 59,
+          "end": 62
+        },
+        {
+          "number": "24",
+          "status": "found",
+          "reason": "",
+          "context": "全場出現 24 次領先易手，雙方都沒能輕鬆",
+          "start": 73,
+          "end": 75
+        },
+        {
+          "number": "2",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆在第3節結束時還領先 2 分，但湖人第4節拿下 33",
+          "start": 120,
+          "end": 121
+        },
+        {
+          "number": "33",
+          "status": "confirmed",
+          "reason": "",
+          "context": "時還領先 2 分，但湖人第4節拿下 33 分，雷霆則得到 27 分。",
+          "start": 133,
+          "end": 135
+        },
+        {
+          "number": "27",
+          "status": "confirmed",
+          "reason": "",
+          "context": "人第4節拿下 33 分，雷霆則得到 27 分。",
+          "start": 144,
+          "end": 146
+        },
+        {
+          "number": "23",
+          "status": "confirmed",
+          "reason": "",
+          "context": "湖人第3節只得到 23 分，第4節的得分表現明顯回",
+          "start": 224,
+          "end": 226
+        },
+        {
+          "number": "6",
+          "status": "found",
+          "reason": "",
+          "context": "節的得分表現明顯回升，單節贏了雷霆 6 分。",
+          "start": 249,
+          "end": 250
+        },
+        {
+          "number": "44",
+          "status": "confirmed",
+          "reason": "",
+          "context": "補得分（非先發球員貢獻的分數）達到 44 分，雷霆為 35 分。",
+          "start": 333,
+          "end": 335
+        },
+        {
+          "number": "35",
+          "status": "confirmed",
+          "reason": "",
+          "context": "貢獻的分數）達到 44 分，雷霆為 35 分。",
+          "start": 342,
+          "end": 344
+        },
+        {
+          "number": "9",
+          "status": "found",
+          "reason": "",
+          "context": "湖人在這項多出 9 分，讓得分來源不只集中在主",
+          "start": 355,
+          "end": 356
+        },
+        {
+          "number": "17",
+          "status": "confirmed",
+          "reason": "",
+          "context": "3 分）的命中率較高，但湖人投進 17 球，雷霆投進 14 球。",
+          "start": 453,
+          "end": 455
+        },
+        {
+          "number": "14",
+          "status": "confirmed",
+          "reason": "",
+          "context": "高，但湖人投進 17 球，雷霆投進 14 球。",
+          "start": 463,
+          "end": 465
+        },
+        {
+          "number": "27",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Luka Dončić 為湖人拿下 27 分、10 籃板（搶下投籃未",
+          "start": 519,
+          "end": 521
+        },
+        {
+          "number": "10",
+          "status": "review",
+          "reason": "湖人的籃板是 43",
+          "context": "Dončić 為湖人拿下 27 分、10 籃板（搶下投籃未進的球），",
+          "start": 524,
+          "end": 526
+        },
+        {
+          "number": "26",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Austin Reaves 貢獻 26 分，讓湖人的主要得分來源有",
+          "start": 567,
+          "end": 569
+        },
+        {
+          "number": "17",
+          "status": "confirmed",
+          "reason": "",
+          "context": "他攻下 17 分，三分球 7 投 5 中",
+          "start": 621,
+          "end": 623
+        },
+        {
+          "number": "7",
+          "status": "found",
+          "reason": "",
+          "context": "他攻下 17 分，三分球 7 投 5 中，外線把握度相當",
+          "start": 630,
+          "end": 631
+        },
+        {
+          "number": "5",
+          "status": "found",
+          "reason": "",
+          "context": "他攻下 17 分，三分球 7 投 5 中，外線把握度相當出色，讓",
+          "start": 634,
+          "end": 635
+        },
+        {
+          "number": "23",
+          "status": "confirmed",
+          "reason": "",
+          "context": "eous-Alexander 拿下 23 分、13 助攻（傳球後直接",
+          "start": 697,
+          "end": 699
+        },
+        {
+          "number": "13",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Alexander 拿下 23 分、13 助攻（傳球後直接幫助隊友得",
+          "start": 702,
+          "end": 704
+        },
+        {
+          "number": "56",
+          "status": "confirmed",
+          "reason": "",
+          "context": "靠近籃框的禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷",
+          "start": 773,
+          "end": 775
+        },
+        {
+          "number": "44",
+          "status": "confirmed",
+          "reason": "",
+          "context": "禁區範圍內取得的分數）以 56 比 44 領先湖人，顯示雷霆在籃框附",
+          "start": 778,
+          "end": 780
+        },
+        {
+          "number": "48.8",
+          "status": "confirmed",
+          "reason": "",
+          "context": "湖人整體投籃命中率為 48.8%，雷霆則是 44.7%。",
+          "start": 831,
+          "end": 835
+        },
+        {
+          "number": "44.7",
+          "status": "confirmed",
+          "reason": "",
+          "context": "投籃命中率為 48.8%，雷霆則是 44.7%。",
+          "start": 842,
+          "end": 846
+        }
+      ]
+    }
+  },
+  "cost_usd": 0.033224
+}

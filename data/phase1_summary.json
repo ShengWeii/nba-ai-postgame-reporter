@@ -1,0 +1,392 @@
+{
+  "python": "3.13.9",
+  "nba_api": "1.12.0",
+  "pandas": "3.1.1",
+  "schedule": {
+    "2025-11-20": [
+      {
+        "game_id": "0022500264",
+        "status": "Final",
+        "period": 4,
+        "matchup": "ORL 129 vs LAC 101"
+      },
+      {
+        "game_id": "0022500265",
+        "status": "Final",
+        "period": 4,
+        "matchup": "MEM 137 vs SAC 96"
+      },
+      {
+        "game_id": "0022500266",
+        "status": "Final/OT",
+        "period": 5,
+        "matchup": "MIL 114 vs PHI 123"
+      },
+      {
+        "game_id": "0022500267",
+        "status": "Final",
+        "period": 4,
+        "matchup": "SAS 135 vs ATL 126"
+      }
+    ],
+    "2026-01-15": [
+      {
+        "game_id": "0022500578",
+        "status": "Final",
+        "period": 4,
+        "matchup": "ORL 118 vs MEM 111"
+      },
+      {
+        "game_id": "0022500579",
+        "status": "Final",
+        "period": 4,
+        "matchup": "DET 108 vs PHX 105"
+      },
+      {
+        "game_id": "0022500580",
+        "status": "Final",
+        "period": 4,
+        "matchup": "MIA 114 vs BOS 119"
+      },
+      {
+        "game_id": "0022500581",
+        "status": "Final",
+        "period": 4,
+        "matchup": "HOU 91 vs OKC 111"
+      },
+      {
+        "game_id": "0022500582",
+        "status": "Final",
+        "period": 4,
+        "matchup": "SAS 119 vs MIL 101"
+      },
+      {
+        "game_id": "0022500583",
+        "status": "Final",
+        "period": 4,
+        "matchup": "DAL 144 vs UTA 122"
+      },
+      {
+        "game_id": "0022500584",
+        "status": "Final",
+        "period": 4,
+        "matchup": "GSW 126 vs NYK 113"
+      },
+      {
+        "game_id": "0022500585",
+        "status": "Final",
+        "period": 4,
+        "matchup": "POR 117 vs ATL 101"
+      },
+      {
+        "game_id": "0022500586",
+        "status": "Final",
+        "period": 4,
+        "matchup": "LAL 117 vs CHA 135"
+      }
+    ],
+    "2026-03-10": [
+      {
+        "game_id": "0022500936",
+        "status": "Final",
+        "period": 4,
+        "matchup": "PHI 139 vs MEM 129"
+      },
+      {
+        "game_id": "0022500937",
+        "status": "Final",
+        "period": 4,
+        "matchup": "BKN 100 vs DET 138"
+      },
+      {
+        "game_id": "0022500938",
+        "status": "Final",
+        "period": 4,
+        "matchup": "MIA 150 vs WAS 129"
+      },
+      {
+        "game_id": "0022500939",
+        "status": "Final",
+        "period": 4,
+        "matchup": "ATL 124 vs DAL 112"
+      },
+      {
+        "game_id": "0022500940",
+        "status": "Final",
+        "period": 4,
+        "matchup": "HOU 113 vs TOR 99"
+      },
+      {
+        "game_id": "0022500941",
+        "status": "Final",
+        "period": 4,
+        "matchup": "MIL 114 vs PHX 129"
+      },
+      {
+        "game_id": "0022500942",
+        "status": "Final",
+        "period": 4,
+        "matchup": "SAS 125 vs BOS 116"
+      },
+      {
+        "game_id": "0022500943",
+        "status": "Final/OT",
+        "period": 5,
+        "matchup": "GSW 124 vs CHI 130"
+      },
+      {
+        "game_id": "0022500944",
+        "status": "Final",
+        "period": 4,
+        "matchup": "POR 101 vs CHA 103"
+      },
+      {
+        "game_id": "0022500945",
+        "status": "Final",
+        "period": 4,
+        "matchup": "SAC 114 vs IND 109"
+      },
+      {
+        "game_id": "0022500946",
+        "status": "Final",
+        "period": 4,
+        "matchup": "LAL 120 vs MIN 106"
+      }
+    ]
+  },
+  "games": [
+    {
+      "game_id": "0022500264",
+      "date": "2025-11-20",
+      "ok": true,
+      "result": {
+        "home_team": "ORL",
+        "away_team": "LAC",
+        "home_score": 129,
+        "away_score": 101,
+        "winner": "ORL",
+        "loser": "LAC",
+        "margin": 28,
+        "final_score_text": "LAC 101 @ ORL 129"
+      },
+      "validation": {
+        "all_passed": true,
+        "failed": [],
+        "checks": {
+          "home_required_team_fields_present": true,
+          "home_player_points_sum_eq_team": true,
+          "home_player_reb_sum_eq_team_or_less": true,
+          "home_player_ast_sum_eq_team": true,
+          "home_player_3pm_sum_eq_team": true,
+          "home_points_formula": true,
+          "home_fg_pct_consistent": true,
+          "home_fg3_pct_consistent": true,
+          "home_reb_eq_oreb_plus_dreb": true,
+          "home_score_eq_linescore": true,
+          "home_period_scores_sum_eq_final": true,
+          "home_period_count_matches": true,
+          "home_players_reasonable_count": true,
+          "home_five_starters": true,
+          "home_required_player_fields_present": true,
+          "home_team_score_in_plausible_range": true,
+          "away_required_team_fields_present": true,
+          "away_player_points_sum_eq_team": true,
+          "away_player_reb_sum_eq_team_or_less": true,
+          "away_player_ast_sum_eq_team": true,
+          "away_player_3pm_sum_eq_team": true,
+          "away_points_formula": true,
+          "away_fg_pct_consistent": true,
+          "away_fg3_pct_consistent": true,
+          "away_reb_eq_oreb_plus_dreb": true,
+          "away_score_eq_linescore": true,
+          "away_period_scores_sum_eq_final": true,
+          "away_period_count_matches": true,
+          "away_players_reasonable_count": true,
+          "away_five_starters": true,
+          "away_required_player_fields_present": true,
+          "away_team_score_in_plausible_range": true,
+          "winner_has_higher_score": true,
+          "no_tie": true,
+          "status_final": true
+        }
+      }
+    },
+    {
+      "game_id": "0022500578",
+      "date": "2026-01-15",
+      "ok": true,
+      "result": {
+        "home_team": "ORL",
+        "away_team": "MEM",
+        "home_score": 118,
+        "away_score": 111,
+        "winner": "ORL",
+        "loser": "MEM",
+        "margin": 7,
+        "final_score_text": "MEM 111 @ ORL 118"
+      },
+      "validation": {
+        "all_passed": true,
+        "failed": [],
+        "checks": {
+          "home_required_team_fields_present": true,
+          "home_player_points_sum_eq_team": true,
+          "home_player_reb_sum_eq_team_or_less": true,
+          "home_player_ast_sum_eq_team": true,
+          "home_player_3pm_sum_eq_team": true,
+          "home_points_formula": true,
+          "home_fg_pct_consistent": true,
+          "home_fg3_pct_consistent": true,
+          "home_reb_eq_oreb_plus_dreb": true,
+          "home_score_eq_linescore": true,
+          "home_period_scores_sum_eq_final": true,
+          "home_period_count_matches": true,
+          "home_players_reasonable_count": true,
+          "home_five_starters": true,
+          "home_required_player_fields_present": true,
+          "home_team_score_in_plausible_range": true,
+          "away_required_team_fields_present": true,
+          "away_player_points_sum_eq_team": true,
+          "away_player_reb_sum_eq_team_or_less": true,
+          "away_player_ast_sum_eq_team": true,
+          "away_player_3pm_sum_eq_team": true,
+          "away_points_formula": true,
+          "away_fg_pct_consistent": true,
+          "away_fg3_pct_consistent": true,
+          "away_reb_eq_oreb_plus_dreb": true,
+          "away_score_eq_linescore": true,
+          "away_period_scores_sum_eq_final": true,
+          "away_period_count_matches": true,
+          "away_players_reasonable_count": true,
+          "away_five_starters": true,
+          "away_required_player_fields_present": true,
+          "away_team_score_in_plausible_range": true,
+          "winner_has_higher_score": true,
+          "no_tie": true,
+          "status_final": true
+        }
+      }
+    },
+    {
+      "game_id": "0022500936",
+      "date": "2026-03-10",
+      "ok": true,
+      "result": {
+        "home_team": "PHI",
+        "away_team": "MEM",
+        "home_score": 139,
+        "away_score": 129,
+        "winner": "PHI",
+        "loser": "MEM",
+        "margin": 10,
+        "final_score_text": "MEM 129 @ PHI 139"
+      },
+      "validation": {
+        "all_passed": true,
+        "failed": [],
+        "checks": {
+          "home_required_team_fields_present": true,
+          "home_player_points_sum_eq_team": true,
+          "home_player_reb_sum_eq_team_or_less": true,
+          "home_player_ast_sum_eq_team": true,
+          "home_player_3pm_sum_eq_team": true,
+          "home_points_formula": true,
+          "home_fg_pct_consistent": true,
+          "home_fg3_pct_consistent": true,
+          "home_reb_eq_oreb_plus_dreb": true,
+          "home_score_eq_linescore": true,
+          "home_period_scores_sum_eq_final": true,
+          "home_period_count_matches": true,
+          "home_players_reasonable_count": true,
+          "home_five_starters": true,
+          "home_required_player_fields_present": true,
+          "home_team_score_in_plausible_range": true,
+          "away_required_team_fields_present": true,
+          "away_player_points_sum_eq_team": true,
+          "away_player_reb_sum_eq_team_or_less": true,
+          "away_player_ast_sum_eq_team": true,
+          "away_player_3pm_sum_eq_team": true,
+          "away_points_formula": true,
+          "away_fg_pct_consistent": true,
+          "away_fg3_pct_consistent": true,
+          "away_reb_eq_oreb_plus_dreb": true,
+          "away_score_eq_linescore": true,
+          "away_period_scores_sum_eq_final": true,
+          "away_period_count_matches": true,
+          "away_players_reasonable_count": true,
+          "away_five_starters": true,
+          "away_required_player_fields_present": true,
+          "away_team_score_in_plausible_range": true,
+          "winner_has_higher_score": true,
+          "no_tie": true,
+          "status_final": true
+        }
+      }
+    },
+    {
+      "game_id": "0022500266",
+      "date": "2025-11-20",
+      "ok": true,
+      "result": {
+        "home_team": "MIL",
+        "away_team": "PHI",
+        "home_score": 114,
+        "away_score": 123,
+        "winner": "PHI",
+        "loser": "MIL",
+        "margin": 9,
+        "final_score_text": "PHI 123 @ MIL 114"
+      },
+      "validation": {
+        "all_passed": true,
+        "failed": [],
+        "checks": {
+          "home_required_team_fields_present": true,
+          "home_player_points_sum_eq_team": true,
+          "home_player_reb_sum_eq_team_or_less": true,
+          "home_player_ast_sum_eq_team": true,
+          "home_player_3pm_sum_eq_team": true,
+          "home_points_formula": true,
+          "home_fg_pct_consistent": true,
+          "home_fg3_pct_consistent": true,
+          "home_reb_eq_oreb_plus_dreb": true,
+          "home_score_eq_linescore": true,
+          "home_period_scores_sum_eq_final": true,
+          "home_period_count_matches": true,
+          "home_players_reasonable_count": true,
+          "home_five_starters": true,
+          "home_required_player_fields_present": true,
+          "home_team_score_in_plausible_range": true,
+          "away_required_team_fields_present": true,
+          "away_player_points_sum_eq_team": true,
+          "away_player_reb_sum_eq_team_or_less": true,
+          "away_player_ast_sum_eq_team": true,
+          "away_player_3pm_sum_eq_team": true,
+          "away_points_formula": true,
+          "away_fg_pct_consistent": true,
+          "away_fg3_pct_consistent": true,
+          "away_reb_eq_oreb_plus_dreb": true,
+          "away_score_eq_linescore": true,
+          "away_period_scores_sum_eq_final": true,
+          "away_period_count_matches": true,
+          "away_players_reasonable_count": true,
+          "away_five_starters": true,
+          "away_required_player_fields_present": true,
+          "away_team_score_in_plausible_range": true,
+          "winner_has_higher_score": true,
+          "no_tie": true,
+          "status_final": true
+        }
+      }
+    }
+  ],
+  "requests": {
+    "total_attempts": 11,
+    "succeeded": 11,
+    "failed": 0,
+    "avg_seconds": 0.34,
+    "max_seconds": 0.48,
+    "errors": []
+  },
+  "elapsed_seconds": 20.5
+}

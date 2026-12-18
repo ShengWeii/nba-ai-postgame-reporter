@@ -1,0 +1,19 @@
+# 金鑰（絕對不可上傳）
+.env
+.streamlit/secrets.toml
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 執行時產生的每日用量計數
+data/usage.json
+
+# 編輯器設定
+.idea/
+demo/*.mp4
+
+# 繳交用簡報（另外交，不放程式碼庫）
+NBA_AI_*.pdf
+NBA_AI_*.pptx

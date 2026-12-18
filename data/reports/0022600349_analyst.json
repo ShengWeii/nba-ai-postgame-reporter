@@ -1,0 +1,574 @@
+{
+  "game_id": "0022600349",
+  "style": "analyst",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:42:08+00:00",
+  "text": "# 第3節44分翻轉戰局，塞爾提克靠外線與板凳擊退籃網\n\n## 賽事總結\n塞爾提克以115比105擊敗籃網，賽後戰績來到17勝8敗，籃網則為8勝16敗。籃網半場以55比47領先，但塞爾提克第3節打出44比22，將局勢翻成91比77領先。籃網末節雖以28比24占優，仍未能追回差距。\n\n## 勝負關鍵\n1. **第3節決定比賽走向**：塞爾提克該節贏22分，將半場8分落後轉為14分領先。相較籃網第1節贏6分、第2節贏2分，第3節的得分落差才是全場最具決定性的轉折。\n\n2. **相同外線出手量，塞爾提克效率更高**：兩隊三分球皆出手46次，塞爾提克命中21球、命中率45.7%，籃網命中18球、命中率39.1%。塞爾提克多進3球、命中率高6.6個百分點，外線產出比籃板更能解釋勝負。\n\n3. **板凳與失誤轉換擴大優勢**：塞爾提克替補得分39比28，多出11分；全隊失誤16次，少於籃網19次，失誤轉換得分也以24比20領先。籃網雖有籃板優勢，卻未能抵銷這些環節的失分。\n\n## 關鍵球員\n塞爾提克的Jayson Tatum繳出36分、6籃板、11助攻，罰球13投11中，是得分與組織核心，但也有6次失誤。籃網的Julius Randle以12投8中拿下26分、8籃板、4助攻，同樣發生6次失誤；兩隊主力都有球權損耗，塞爾提克則另有Derrick White貢獻22分。\n\n板凳方面，塞爾提克的Sam Hauser三分球6投4中、攻下16分，Baylor Scheierman則以三分球7投4中拿下12分。相較籃網替補得分最高的Egor Dëmin拿10分，塞爾提克板凳提供了更充足的進攻支援。\n\n## 數據亮點\n籃網籃板40比35領先，進攻籃板10比8、二次進攻得分12比9也占優，但禁區得分反而以30比32落後。塞爾提克投籃命中率46.3%，高於籃網43.0%；助攻28比25，同樣占上風。籃網的籃板優勢並未轉化為足夠的整體進攻優勢。\n\n## 結語\n這場比賽的主軸不是籃板控制，而是塞爾提克第3節的得分爆發，以及全場較佳的外線效率與板凳產出。籃網即使掌握40個籃板，仍不足以抵銷塞爾提克21記三分球與39分替補得分的威力。",
+  "check": {
+    "total": 69,
+    "confirmed": 62,
+    "found": 7,
+    "review": 0,
+    "items": [
+      {
+        "number": "44",
+        "status": "found",
+        "reason": "",
+        "context": "# 第3節44分翻轉戰局，塞爾提克靠外線與",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "number": "115",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克以115比105擊敗籃網，賽後戰績來",
+        "start": 42,
+        "end": 45
+      },
+      {
+        "number": "105",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克以115比105擊敗籃網，賽後戰績來到17勝",
+        "start": 46,
+        "end": 49
+      },
+      {
+        "number": "17",
+        "status": "found",
+        "reason": "",
+        "context": "115比105擊敗籃網，賽後戰績來到17勝8敗，籃網則為8勝16敗。",
+        "start": 60,
+        "end": 62
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比105擊敗籃網，賽後戰績來到17勝8敗，籃網則為8勝16敗。",
+        "start": 63,
+        "end": 64
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "網，賽後戰績來到17勝8敗，籃網則為8勝16敗。",
+        "start": 70,
+        "end": 71
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "賽後戰績來到17勝8敗，籃網則為8勝16敗。",
+        "start": 72,
+        "end": 74
+      },
+      {
+        "number": "55",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網半場以55比47領先，但塞爾提克第3節",
+        "start": 81,
+        "end": 83
+      },
+      {
+        "number": "47",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網半場以55比47領先，但塞爾提克第3節打出4",
+        "start": 84,
+        "end": 86
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "55比47領先，但塞爾提克第3節打出44比22，將局勢翻成91比77",
+        "start": 99,
+        "end": 101
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "47領先，但塞爾提克第3節打出44比22，將局勢翻成91比77領先。",
+        "start": 102,
+        "end": 104
+      },
+      {
+        "number": "91",
+        "status": "confirmed",
+        "reason": "",
+        "context": "提克第3節打出44比22，將局勢翻成91比77領先。",
+        "start": 110,
+        "end": 112
+      },
+      {
+        "number": "77",
+        "status": "confirmed",
+        "reason": "",
+        "context": "3節打出44比22，將局勢翻成91比77領先。",
+        "start": 113,
+        "end": 115
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網末節雖以28比24占優，仍未能追回差距。",
+        "start": 124,
+        "end": 126
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網末節雖以28比24占優，仍未能追回差距。",
+        "start": 127,
+        "end": 129
+      },
+      {
+        "number": "22",
+        "status": "found",
+        "reason": "",
+        "context": "第3節決定比賽走向：塞爾提克該節贏22分，將半場8分落後轉為14分",
+        "start": 174,
+        "end": 176
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "賽走向：塞爾提克該節贏22分，將半場8分落後轉為14分領先。",
+        "start": 181,
+        "end": 182
+      },
+      {
+        "number": "14",
+        "status": "found",
+        "reason": "",
+        "context": "提克該節贏22分，將半場8分落後轉為14分領先。",
+        "start": 187,
+        "end": 189
+      },
+      {
+        "number": "6",
+        "status": "found",
+        "reason": "",
+        "context": "相較籃網第1節贏6分、第2節贏2分，第3節的得",
+        "start": 201,
+        "end": 202
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "相較籃網第1節贏6分、第2節贏2分，第3節的得分落差才是全場",
+        "start": 208,
+        "end": 209
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，塞爾提克效率更高：兩隊三分球皆出手46次，塞爾提克命中21球、命中",
+        "start": 266,
+        "end": 268
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "兩隊三分球皆出手46次，塞爾提克命中21球、命中率45.7%，籃網命",
+        "start": 276,
+        "end": 278
+      },
+      {
+        "number": "45.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "手46次，塞爾提克命中21球、命中率45.7%，籃網命中18球、命中率3",
+        "start": 283,
+        "end": 287
+      },
+      {
+        "number": "18",
+        "status": "confirmed",
+        "reason": "",
+        "context": "中21球、命中率45.7%，籃網命中18球、命中率39.1%。",
+        "start": 293,
+        "end": 295
+      },
+      {
+        "number": "39.1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "率45.7%，籃網命中18球、命中率39.1%。",
+        "start": 300,
+        "end": 304
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克多進3球、命中率高6.6個百分點，",
+        "start": 312,
+        "end": 313
+      },
+      {
+        "number": "6.6",
+        "status": "found",
+        "reason": "",
+        "context": "塞爾提克多進3球、命中率高6.6個百分點，外線產出比籃板更能",
+        "start": 319,
+        "end": 322
+      },
+      {
+        "number": "39",
+        "status": "confirmed",
+        "reason": "",
+        "context": "與失誤轉換擴大優勢：塞爾提克替補得分39比28，多出11分；",
+        "start": 370,
+        "end": 372
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "轉換擴大優勢：塞爾提克替補得分39比28，多出11分；",
+        "start": 373,
+        "end": 375
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "勢：塞爾提克替補得分39比28，多出11分；",
+        "start": 378,
+        "end": 380
+      },
+      {
+        "number": "16",
+        "status": "found",
+        "reason": "",
+        "context": "全隊失誤16次，少於籃網19次，失誤轉換",
+        "start": 386,
+        "end": 388
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "全隊失誤16次，少於籃網19次，失誤轉換得分也以24比2",
+        "start": 394,
+        "end": 396
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "次，少於籃網19次，失誤轉換得分也以24比20領先。",
+        "start": 406,
+        "end": 408
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "於籃網19次，失誤轉換得分也以24比20領先。",
+        "start": 409,
+        "end": 411
+      },
+      {
+        "number": "36",
+        "status": "confirmed",
+        "reason": "",
+        "context": "爾提克的Jayson Tatum繳出36分、6籃板、11助攻，罰球1",
+        "start": 465,
+        "end": 467
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Jayson Tatum繳出36分、6籃板、11助攻，罰球13投1",
+        "start": 469,
+        "end": 470
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "on Tatum繳出36分、6籃板、11助攻，罰球13投11中，是得",
+        "start": 473,
+        "end": 475
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "m繳出36分、6籃板、11助攻，罰球13投11中，是得分與組織核心，",
+        "start": 480,
+        "end": 482
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "36分、6籃板、11助攻，罰球13投11中，是得分與組織核心，但也有",
+        "start": 483,
+        "end": 485
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "3投11中，是得分與組織核心，但也有6次失誤。",
+        "start": 499,
+        "end": 500
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網的Julius Randle以12投8中拿下26分、8籃板、4",
+        "start": 521,
+        "end": 523
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "的Julius Randle以12投8中拿下26分、8籃板、4助攻",
+        "start": 524,
+        "end": 525
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ius Randle以12投8中拿下26分、8籃板、4助攻，同樣發生",
+        "start": 528,
+        "end": 530
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Randle以12投8中拿下26分、8籃板、4助攻，同樣發生6次失",
+        "start": 532,
+        "end": 533
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "le以12投8中拿下26分、8籃板、4助攻，同樣發生6次失誤；",
+        "start": 536,
+        "end": 537
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "拿下26分、8籃板、4助攻，同樣發生6次失誤；",
+        "start": 544,
+        "end": 545
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "則另有Derrick White貢獻22分。",
+        "start": 582,
+        "end": 584
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克的Sam Hauser三分球6投4中、攻下16分，Bayl",
+        "start": 611,
+        "end": 612
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "提克的Sam Hauser三分球6投4中、攻下16分，Baylor",
+        "start": 613,
+        "end": 614
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "m Hauser三分球6投4中、攻下16分，Baylor Schei",
+        "start": 618,
+        "end": 620
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "or Scheierman則以三分球7投4中拿下12分。",
+        "start": 644,
+        "end": 645
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Scheierman則以三分球7投4中拿下12分。",
+        "start": 646,
+        "end": 647
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "eierman則以三分球7投4中拿下12分。",
+        "start": 650,
+        "end": 652
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "替補得分最高的Egor Dëmin拿10分，塞爾提克板凳提供了更充足",
+        "start": 676,
+        "end": 678
+      },
+      {
+        "number": "40",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網籃板40比35領先，進攻籃板10比8",
+        "start": 712,
+        "end": 714
+      },
+      {
+        "number": "35",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網籃板40比35領先，進攻籃板10比8、二次",
+        "start": 715,
+        "end": 717
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網籃板40比35領先，進攻籃板10比8、二次進攻得分12比9也",
+        "start": 724,
+        "end": 726
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "網籃板40比35領先，進攻籃板10比8、二次進攻得分12比9也占優",
+        "start": 727,
+        "end": 728
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "領先，進攻籃板10比8、二次進攻得分12比9也占優，但禁區得分反而以",
+        "start": 735,
+        "end": 737
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "進攻籃板10比8、二次進攻得分12比9也占優，但禁區得分反而以30",
+        "start": 738,
+        "end": 739
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "得分12比9也占優，但禁區得分反而以30比32落後。",
+        "start": 751,
+        "end": 753
+      },
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "2比9也占優，但禁區得分反而以30比32落後。",
+        "start": 754,
+        "end": 756
+      },
+      {
+        "number": "46.3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克投籃命中率46.3%，高於籃網43.0%；",
+        "start": 768,
+        "end": 772
+      },
+      {
+        "number": "43.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "爾提克投籃命中率46.3%，高於籃網43.0%；",
+        "start": 778,
+        "end": 782
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "助攻28比25，同樣占上風。",
+        "start": 786,
+        "end": 788
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "助攻28比25，同樣占上風。",
+        "start": 789,
+        "end": 791
+      },
+      {
+        "number": "40",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網即使掌握40個籃板，仍不足以抵銷塞爾提克",
+        "start": 880,
+        "end": 882
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "掌握40個籃板，仍不足以抵銷塞爾提克21記三分球與39分替補得分的威",
+        "start": 896,
+        "end": 898
+      },
+      {
+        "number": "39",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，仍不足以抵銷塞爾提克21記三分球與39分替補得分的威力。",
+        "start": 903,
+        "end": 905
+      }
+    ]
+  },
+  "usage": {
+    "input": 3785,
+    "output": 830
+  },
+  "draft": null,
+  "cost_usd": 0.01587
+}

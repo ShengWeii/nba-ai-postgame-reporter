@@ -1,0 +1,590 @@
+{
+  "game_id": "0022500266",
+  "style": "analyst",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:34:57+00:00",
+  "text": "# Maxey 54 分領軍，76人靠籃板與延長賽壓過公鹿\n\n## 賽事總結\n費城76人以 123 比 114 擊敗密爾瓦基公鹿。76人首節以 33 比 20 領先，公鹿次節以 37 比 22 回應，半場反以 57 比 55 超前。76人第4節拿下 29 分，公鹿得到 25 分，雙方以 106 比 106 進入延長賽；76人再以 17 比 8 定勝負。全場出現 12 次領先易手、4 次平手，最終差別不只在投籃準度，更在籃板與失誤後的得分產出。\n\n## 勝負關鍵\n1. **進攻籃板補足命中率落差。**76人投籃命中率 43.3%，低於公鹿的 48.9%，但籃板以 52 比 42 領先，進攻籃板更以 11 比 3 佔優。76人二次進攻得分 11 比 2，多出 9 分，是抵銷效率劣勢的重要來源。\n2. **失誤數相同，轉換收益不同。**兩隊各有 14 次失誤，76人失誤轉換得分卻以 25 比 16 領先；快攻得分同樣以 19 比 10 佔優。從數據來看，重點不是公鹿失誤更多，而是76人更能把這類機會化為分數。\n3. **外線產量與罰球形成支撐。**76人三分球 53 投 18 中，公鹿 36 投 14 中；即使命中率以 34.0% 落後公鹿的 38.9%，76人仍多命中 4 顆。罰球方面，76人 26 罰 21 中，公鹿 13 罰 10 中，成為另一項得分優勢。\n\n## 關鍵球員\nTyrese Maxey 上場 47 分鐘，以 30 投 18 中攻下 54 分，另有 9 助攻、3 抄截及 3 阻攻，是76人的主要產出核心。Paul George 以 12 投 7 中、三分球 7 投 4 中貢獻 21 分。\n\n公鹿由 Ryan Rollins 繳出 32 分、14 助攻，Bobby Portis 以 14 投 9 中拿下 19 分；相較之下，76人除了 Maxey 的得分，也有 VJ Edgecombe 的 12 分、10 籃板支援。\n\n## 數據亮點\n兩隊助攻同為 30 次，公鹿禁區得分以 48 比 42 領先，顯示公鹿並非缺乏得分來源。公鹿 Myles Turner 貢獻 14 分、10 籃板，但團隊進攻籃板僅 3 個；76人則有 Andre Drummond 抓下 8 籃板，協助建立團隊籃板優勢。\n\n## 結語\n公鹿握有較高投籃命中率與禁區得分，76人則以二次進攻、失誤轉換及外線產量回應。Maxey 的 54 分奠定進攻基礎，延長賽團隊以 17 比 8 壓過公鹿，才是將拉鋸轉為勝局的最後關鍵。",
+  "check": {
+    "total": 71,
+    "confirmed": 66,
+    "found": 5,
+    "review": 0,
+    "items": [
+      {
+        "number": "54",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# Maxey 54 分領軍，76人靠籃板與延長",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "number": "123",
+        "status": "confirmed",
+        "reason": "",
+        "context": "費城76人以 123 比 114 擊敗密爾瓦基公",
+        "start": 46,
+        "end": 49
+      },
+      {
+        "number": "114",
+        "status": "confirmed",
+        "reason": "",
+        "context": "費城76人以 123 比 114 擊敗密爾瓦基公鹿。",
+        "start": 52,
+        "end": 55
+      },
+      {
+        "number": "33",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人首節以 33 比 20 領先，公鹿次節以",
+        "start": 72,
+        "end": 74
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人首節以 33 比 20 領先，公鹿次節以 37 比",
+        "start": 77,
+        "end": 79
+      },
+      {
+        "number": "37",
+        "status": "confirmed",
+        "reason": "",
+        "context": "33 比 20 領先，公鹿次節以 37 比 22 回應，半場反以",
+        "start": 89,
+        "end": 91
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "20 領先，公鹿次節以 37 比 22 回應，半場反以 57 比",
+        "start": 94,
+        "end": 96
+      },
+      {
+        "number": "57",
+        "status": "confirmed",
+        "reason": "",
+        "context": "以 37 比 22 回應，半場反以 57 比 55 超前。",
+        "start": 105,
+        "end": 107
+      },
+      {
+        "number": "55",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 22 回應，半場反以 57 比 55 超前。",
+        "start": 110,
+        "end": 112
+      },
+      {
+        "number": "29",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人第4節拿下 29 分，公鹿得到 25 分，雙",
+        "start": 125,
+        "end": 127
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "6人第4節拿下 29 分，公鹿得到 25 分，雙方以 106 比 1",
+        "start": 135,
+        "end": 137
+      },
+      {
+        "number": "106",
+        "status": "confirmed",
+        "reason": "",
+        "context": "9 分，公鹿得到 25 分，雙方以 106 比 106 進入延長賽；",
+        "start": 144,
+        "end": 147
+      },
+      {
+        "number": "106",
+        "status": "confirmed",
+        "reason": "",
+        "context": "得到 25 分，雙方以 106 比 106 進入延長賽；",
+        "start": 150,
+        "end": 153
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人再以 17 比 8 定勝負。",
+        "start": 166,
+        "end": 168
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人再以 17 比 8 定勝負。",
+        "start": 171,
+        "end": 172
+      },
+      {
+        "number": "12",
+        "status": "found",
+        "reason": "",
+        "context": "全場出現 12 次領先易手、4 次平手，最",
+        "start": 182,
+        "end": 184
+      },
+      {
+        "number": "4",
+        "status": "found",
+        "reason": "",
+        "context": "全場出現 12 次領先易手、4 次平手，最終差別不只在投籃",
+        "start": 191,
+        "end": 192
+      },
+      {
+        "number": "43.3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人投籃命中率 43.3%，低於公鹿的 48.9%，",
+        "start": 261,
+        "end": 265
+      },
+      {
+        "number": "48.9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投籃命中率 43.3%，低於公鹿的 48.9%，但籃板以 52 比 42",
+        "start": 273,
+        "end": 277
+      },
+      {
+        "number": "52",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，低於公鹿的 48.9%，但籃板以 52 比 42 領先，進攻籃板更",
+        "start": 284,
+        "end": 286
+      },
+      {
+        "number": "42",
+        "status": "confirmed",
+        "reason": "",
+        "context": "的 48.9%，但籃板以 52 比 42 領先，進攻籃板更以 11",
+        "start": 289,
+        "end": 291
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "52 比 42 領先，進攻籃板更以 11 比 3 佔優。",
+        "start": 302,
+        "end": 304
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "42 領先，進攻籃板更以 11 比 3 佔優。",
+        "start": 307,
+        "end": 308
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人二次進攻得分 11 比 2，多出 9 分，是抵",
+        "start": 322,
+        "end": 324
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人二次進攻得分 11 比 2，多出 9 分，是抵銷效率劣",
+        "start": 327,
+        "end": 328
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "人二次進攻得分 11 比 2，多出 9 分，是抵銷效率劣勢的重要來",
+        "start": 332,
+        "end": 333
+      },
+      {
+        "number": "14",
+        "status": "found",
+        "reason": "",
+        "context": "兩隊各有 14 次失誤，76人失誤轉換得分",
+        "start": 375,
+        "end": 377
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "4 次失誤，76人失誤轉換得分卻以 25 比 16 領先；",
+        "start": 394,
+        "end": 396
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，76人失誤轉換得分卻以 25 比 16 領先；",
+        "start": 399,
+        "end": 401
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快攻得分同樣以 19 比 10 佔優。",
+        "start": 413,
+        "end": 415
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快攻得分同樣以 19 比 10 佔優。",
+        "start": 418,
+        "end": 420
+      },
+      {
+        "number": "53",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人三分球 53 投 18 中，公鹿 36",
+        "start": 485,
+        "end": 487
+      },
+      {
+        "number": "18",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人三分球 53 投 18 中，公鹿 36 投 14",
+        "start": 490,
+        "end": 492
+      },
+      {
+        "number": "36",
+        "status": "confirmed",
+        "reason": "",
+        "context": "人三分球 53 投 18 中，公鹿 36 投 14 中；",
+        "start": 498,
+        "end": 500
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "53 投 18 中，公鹿 36 投 14 中；",
+        "start": 503,
+        "end": 505
+      },
+      {
+        "number": "34.0",
+        "status": "found",
+        "reason": "",
+        "context": "即使命中率以 34.0% 落後公鹿的 38.9%，",
+        "start": 515,
+        "end": 519
+      },
+      {
+        "number": "38.9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "使命中率以 34.0% 落後公鹿的 38.9%，76人仍多命中 4 顆。",
+        "start": 527,
+        "end": 531
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "公鹿的 38.9%，76人仍多命中 4 顆。",
+        "start": 541,
+        "end": 542
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "罰球方面，76人 26 罰 21 中，公鹿 13",
+        "start": 554,
+        "end": 556
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "罰球方面，76人 26 罰 21 中，公鹿 13 罰 10",
+        "start": 559,
+        "end": 561
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，76人 26 罰 21 中，公鹿 13 罰 10 中，成為另一項得",
+        "start": 567,
+        "end": 569
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "26 罰 21 中，公鹿 13 罰 10 中，成為另一項得分優勢。",
+        "start": 572,
+        "end": 574
+      },
+      {
+        "number": "47",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Tyrese Maxey 上場 47 分鐘，以 30 投 18",
+        "start": 613,
+        "end": 615
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Maxey 上場 47 分鐘，以 30 投 18 中攻下 54 分",
+        "start": 621,
+        "end": 623
+      },
+      {
+        "number": "18",
+        "status": "confirmed",
+        "reason": "",
+        "context": "y 上場 47 分鐘，以 30 投 18 中攻下 54 分，另有 9",
+        "start": 626,
+        "end": 628
+      },
+      {
+        "number": "54",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分鐘，以 30 投 18 中攻下 54 分，另有 9 助攻、3 抄",
+        "start": 633,
+        "end": 635
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投 18 中攻下 54 分，另有 9 助攻、3 抄截及 3 阻攻",
+        "start": 641,
+        "end": 642
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "中攻下 54 分，另有 9 助攻、3 抄截及 3 阻攻，是76人",
+        "start": 646,
+        "end": 647
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "4 分，另有 9 助攻、3 抄截及 3 阻攻，是76人的主要產出核",
+        "start": 652,
+        "end": 653
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Paul George 以 12 投 7 中、三分球 7 投",
+        "start": 683,
+        "end": 685
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "aul George 以 12 投 7 中、三分球 7 投 4 中",
+        "start": 688,
+        "end": 689
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ge 以 12 投 7 中、三分球 7 投 4 中貢獻 21 分。",
+        "start": 696,
+        "end": 697
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "12 投 7 中、三分球 7 投 4 中貢獻 21 分。",
+        "start": 700,
+        "end": 701
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "7 中、三分球 7 投 4 中貢獻 21 分。",
+        "start": 706,
+        "end": 708
+      },
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "由 Ryan Rollins 繳出 32 分、14 助攻，Bobby",
+        "start": 733,
+        "end": 735
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "n Rollins 繳出 32 分、14 助攻，Bobby Port",
+        "start": 738,
+        "end": 740
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "助攻，Bobby Portis 以 14 投 9 中拿下 19 分；",
+        "start": 759,
+        "end": 761
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "bby Portis 以 14 投 9 中拿下 19 分；",
+        "start": 764,
+        "end": 765
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "rtis 以 14 投 9 中拿下 19 分；",
+        "start": 770,
+        "end": 772
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "也有 VJ Edgecombe 的 12 分、10 籃板支援。",
+        "start": 814,
+        "end": 816
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Edgecombe 的 12 分、10 籃板支援。",
+        "start": 819,
+        "end": 821
+      },
+      {
+        "number": "30",
+        "status": "found",
+        "reason": "",
+        "context": "兩隊助攻同為 30 次，公鹿禁區得分以 48",
+        "start": 844,
+        "end": 846
+      },
+      {
+        "number": "48",
+        "status": "confirmed",
+        "reason": "",
+        "context": "助攻同為 30 次，公鹿禁區得分以 48 比 42 領先，顯示公鹿並",
+        "start": 857,
+        "end": 859
+      },
+      {
+        "number": "42",
+        "status": "confirmed",
+        "reason": "",
+        "context": "30 次，公鹿禁區得分以 48 比 42 領先，顯示公鹿並非缺乏得分",
+        "start": 862,
+        "end": 864
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鹿 Myles Turner 貢獻 14 分、10 籃板，但團隊進攻",
+        "start": 900,
+        "end": 902
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "es Turner 貢獻 14 分、10 籃板，但團隊進攻籃板僅 3",
+        "start": 905,
+        "end": 907
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分、10 籃板，但團隊進攻籃板僅 3 個；",
+        "start": 920,
+        "end": 921
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Andre Drummond 抓下 8 籃板，協助建立團隊籃板優勢",
+        "start": 948,
+        "end": 949
+      },
+      {
+        "number": "54",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Maxey 的 54 分奠定進攻基礎，延長賽團隊",
+        "start": 1019,
+        "end": 1021
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "54 分奠定進攻基礎，延長賽團隊以 17 比 8 壓過公鹿，才是將拉",
+        "start": 1037,
+        "end": 1039
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "定進攻基礎，延長賽團隊以 17 比 8 壓過公鹿，才是將拉鋸轉為勝",
+        "start": 1042,
+        "end": 1043
+      }
+    ]
+  },
+  "usage": {
+    "input": 3410,
+    "output": 849
+  },
+  "draft": null,
+  "cost_usd": 0.01531
+}

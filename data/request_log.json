@@ -1,0 +1,123 @@
+[
+  {
+    "endpoint": "ScoreboardV3",
+    "label": "scoreboard 2025-11-20",
+    "params": {
+      "game_date": "2025-11-20"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.47,
+    "http_status": 200
+  },
+  {
+    "endpoint": "ScoreboardV3",
+    "label": "scoreboard 2026-01-15",
+    "params": {
+      "game_date": "2026-01-15"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.48,
+    "http_status": 200
+  },
+  {
+    "endpoint": "ScoreboardV3",
+    "label": "scoreboard 2026-03-10",
+    "params": {
+      "game_date": "2026-03-10"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.4,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreSummaryV3",
+    "label": "summary 0022500264",
+    "params": {
+      "game_id": "0022500264"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.27,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreTraditionalV3",
+    "label": "traditional 0022500264",
+    "params": {
+      "game_id": "0022500264"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.3,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreSummaryV3",
+    "label": "summary 0022500578",
+    "params": {
+      "game_id": "0022500578"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.32,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreTraditionalV3",
+    "label": "traditional 0022500578",
+    "params": {
+      "game_id": "0022500578"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.26,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreSummaryV3",
+    "label": "summary 0022500936",
+    "params": {
+      "game_id": "0022500936"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.31,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreTraditionalV3",
+    "label": "traditional 0022500936",
+    "params": {
+      "game_id": "0022500936"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.28,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreSummaryV3",
+    "label": "summary 0022500266",
+    "params": {
+      "game_id": "0022500266"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.34,
+    "http_status": 200
+  },
+  {
+    "endpoint": "BoxScoreTraditionalV3",
+    "label": "traditional 0022500266",
+    "params": {
+      "game_id": "0022500266"
+    },
+    "attempt": 1,
+    "ok": true,
+    "seconds": 0.33,
+    "http_status": 200
+  }
+]

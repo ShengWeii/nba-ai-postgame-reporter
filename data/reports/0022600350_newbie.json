@@ -1,0 +1,464 @@
+{
+  "game_id": "0022600350",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:48:46+00:00",
+  "text": "# 雷霆末節翻盤，Shai Gilgeous-Alexander 32 分擊退暴龍\n\n## 賽事總結\n雷霆主場以 116 比 110 擊敗暴龍，勝負重點就在最後階段。暴龍第3節拿下 34 分，帶著領先進入末節；雷霆則在第4節重新掌握比分，沒有讓暴龍把優勢留到終場。\n\n這場比賽有 5 次領先易手、7 次平手，雙方都曾取得主動權。從數據來看，雷霆並非每個面向都占上風，但投籃把握度與末節表現，成了更有分量的勝負因素。\n\n## 勝負關鍵\n1. **末節得分拉開局面**  \n   雷霆第4節攻下 31 分，暴龍只有 22 分，雷霆單節贏了 9 分。對照暴龍第3節的反超，雷霆最後這段回應，直接改變了比賽結果。\n\n2. **出手更能換成分數**  \n   雷霆投籃命中率為 47.0%，暴龍為 39.4%。也就是說，雷霆把出手機會轉成進球的表現更好，這讓暴龍即使掌握較多籃板，仍未能換得勝利。\n\n3. **外線把握度有落差**  \n   三分球（在三分線外投進可得 3 分）的命中率，雷霆為 37.0%，暴龍為 28.1%。雷霆外線表現較佳，讓進攻不只依靠靠近籃框的出手。\n\n## 關鍵球員\nShai Gilgeous-Alexander 是雷霆最主要的得分來源，攻下 32 分，投籃 19 投 13 中。他不只是得分多，出手也很有效率，是雷霆進攻的重要支柱。\n\n雷霆球員 Aday Mara 個人拿下 17 分、12 籃板；Jared McCain 的三分球則是 6 投 4 中。前者提供得分與籃板，後者帶來外線火力，讓雷霆有不同的得分選擇。\n\n暴龍方面，Scottie Barnes 貢獻 24 分、14 籃板，得分與籃板都扛起重任。Ja'Kobe Walter 另有 21 分，是暴龍進攻的重要支援。\n\n## 數據亮點\n暴龍抓下 17 個進攻籃板（己方投籃未進後搶回的籃板），並拿到 20 分二次進攻得分（搶回進攻籃板後取得的分數）。這些額外機會，是暴龍能持續競爭的重要本錢。\n\n罰球（站在罰球線、沒有對手直接防守的投籃）也是暴龍的亮點，命中率達 87.1%；雷霆則為 71.8%。暴龍在這個環節表現更穩，但仍不足以抵銷整體投籃的落差。\n\n## 結語\n這場球提醒新手球迷：籃板搶得多，不代表最後就會贏。暴龍靠額外進攻機會維持競爭力，雷霆則以更好的投籃把握度，加上末節更突出的得分表現，把勝利留下。",
+  "check": {
+    "total": 27,
+    "confirmed": 25,
+    "found": 2,
+    "review": 0,
+    "items": [
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ilgeous-Alexander 32 分擊退暴龍",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "number": "116",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆主場以 116 比 110 擊敗暴龍，勝負",
+        "start": 57,
+        "end": 60
+      },
+      {
+        "number": "110",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆主場以 116 比 110 擊敗暴龍，勝負重點就在最後",
+        "start": 63,
+        "end": 66
+      },
+      {
+        "number": "34",
+        "status": "confirmed",
+        "reason": "",
+        "context": "暴龍第3節拿下 34 分，帶著領先進入末節；",
+        "start": 91,
+        "end": 93
+      },
+      {
+        "number": "5",
+        "status": "found",
+        "reason": "",
+        "context": "這場比賽有 5 次領先易手、7 次平手，雙",
+        "start": 140,
+        "end": 141
+      },
+      {
+        "number": "7",
+        "status": "found",
+        "reason": "",
+        "context": "這場比賽有 5 次領先易手、7 次平手，雙方都曾取得主動權",
+        "start": 148,
+        "end": 149
+      },
+      {
+        "number": "31",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆第4節攻下 31 分，暴龍只有 22 分，雷",
+        "start": 246,
+        "end": 248
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆第4節攻下 31 分，暴龍只有 22 分，雷霆單節贏了 9 分。",
+        "start": 256,
+        "end": 258
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，暴龍只有 22 分，雷霆單節贏了 9 分。",
+        "start": 268,
+        "end": 269
+      },
+      {
+        "number": "47.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆投籃命中率為 47.0%，暴龍為 39.4%。",
+        "start": 334,
+        "end": 338
+      },
+      {
+        "number": "39.4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "霆投籃命中率為 47.0%，暴龍為 39.4%。",
+        "start": 344,
+        "end": 348
+      },
+      {
+        "number": "37.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投進可得 3 分）的命中率，雷霆為 37.0%，暴龍為 28.1%。",
+        "start": 443,
+        "end": 447
+      },
+      {
+        "number": "28.1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "命中率，雷霆為 37.0%，暴龍為 28.1%。",
+        "start": 453,
+        "end": 457
+      },
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "er 是雷霆最主要的得分來源，攻下 32 分，投籃 19 投 13",
+        "start": 532,
+        "end": 534
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "要的得分來源，攻下 32 分，投籃 19 投 13 中。",
+        "start": 540,
+        "end": 542
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "源，攻下 32 分，投籃 19 投 13 中。",
+        "start": 545,
+        "end": 547
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "球員 Aday Mara 個人拿下 17 分、12 籃板；",
+        "start": 599,
+        "end": 601
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ay Mara 個人拿下 17 分、12 籃板；",
+        "start": 604,
+        "end": 606
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "red McCain 的三分球則是 6 投 4 中。",
+        "start": 630,
+        "end": 631
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "McCain 的三分球則是 6 投 4 中。",
+        "start": 634,
+        "end": 635
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Scottie Barnes 貢獻 24 分、14 籃板，得分與籃板",
+        "start": 694,
+        "end": 696
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ie Barnes 貢獻 24 分、14 籃板，得分與籃板都扛起重任",
+        "start": 699,
+        "end": 701
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Ja'Kobe Walter 另有 21 分，是暴龍進攻的重要支援。",
+        "start": 734,
+        "end": 736
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "暴龍抓下 17 個進攻籃板（己方投籃未進後",
+        "start": 765,
+        "end": 767
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "己方投籃未進後搶回的籃板），並拿到 20 分二次進攻得分（搶回進攻籃",
+        "start": 792,
+        "end": 794
+      },
+      {
+        "number": "87.1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "守的投籃）也是暴龍的亮點，命中率達 87.1%；",
+        "start": 874,
+        "end": 878
+      },
+      {
+        "number": "71.8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "雷霆則為 71.8%。",
+        "start": 885,
+        "end": 889
+      }
+    ]
+  },
+  "usage": {
+    "input": 8056,
+    "output": 1672
+  },
+  "draft": {
+    "text": "# 雷霆末節翻盤，Shai Gilgeous-Alexander 32 分擊退暴龍\n\n## 賽事總結\n雷霆主場以 116 比 110 擊敗暴龍，勝負重點就在最後階段。暴龍第3節拿下 34 分，帶著領先進入末節；雷霆則在第4節重新掌握比分，沒有讓暴龍把優勢留到終場。\n\n這場比賽有 5 次領先易手、7 次平手，雙方都曾取得主動權。從數據來看，雷霆並非每個面向都占上風，但投籃把握度與末節表現，成了更有分量的勝負因素。\n\n## 勝負關鍵\n1. **末節得分拉開局面**  \n   雷霆第4節攻下 31 分，暴龍只有 22 分，雷霆單節贏了 9 分。對照暴龍第3節的反超，雷霆最後這段回應，直接改變了比賽結果。\n\n2. **出手更能換成分數**  \n   雷霆投籃命中率為 47.0%，暴龍為 39.4%。也就是說，雷霆把出手機會轉成進球的表現更好，這讓暴龍即使掌握較多籃板，仍未能換得勝利。\n\n3. **外線把握度有落差**  \n   三分球（在三分線外投進可得 3 分）的命中率，雷霆為 37.0%，暴龍為 28.1%。雷霆外線表現較佳，讓進攻不只依靠靠近籃框的出手。\n\n## 關鍵球員\nShai Gilgeous-Alexander 是雷霆最主要的得分來源，攻下 32 分，投籃 19 投 13 中。他不只是得分多，出手也很有效率，是雷霆進攻的重要支柱。\n\nAday Mara 為雷霆拿下 17 分、12 籃板；Jared McCain 的三分球則是 6 投 4 中。前者提供得分與籃板，後者帶來外線火力，讓雷霆有不同的得分選擇。\n\n暴龍方面，Scottie Barnes 貢獻 24 分、14 籃板，得分與籃板都扛起重任。Ja'Kobe Walter 另有 21 分，是暴龍進攻的重要支援。\n\n## 數據亮點\n暴龍抓下 17 個進攻籃板（己方投籃未進後搶回的籃板），並拿到 20 分二次進攻得分（搶回進攻籃板後取得的分數）。這些額外機會，是暴龍能持續競爭的重要本錢。\n\n罰球（站在罰球線、沒有對手直接防守的投籃）也是暴龍的亮點，命中率達 87.1%；雷霆則為 71.8%。暴龍在這個環節表現更穩，但仍不足以抵銷整體投籃的落差。\n\n## 結語\n這場球提醒新手球迷：籃板搶得多，不代表最後就會贏。暴龍靠額外進攻機會維持競爭力，雷霆則以更好的投籃把握度，加上末節更突出的得分表現，把勝利留下。",
+    "check": {
+      "total": 27,
+      "confirmed": 23,
+      "found": 3,
+      "review": 1,
+      "items": [
+        {
+          "number": "32",
+          "status": "confirmed",
+          "reason": "",
+          "context": "ilgeous-Alexander 32 分擊退暴龍",
+          "start": 33,
+          "end": 35
+        },
+        {
+          "number": "116",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆主場以 116 比 110 擊敗暴龍，勝負",
+          "start": 57,
+          "end": 60
+        },
+        {
+          "number": "110",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆主場以 116 比 110 擊敗暴龍，勝負重點就在最後",
+          "start": 63,
+          "end": 66
+        },
+        {
+          "number": "34",
+          "status": "confirmed",
+          "reason": "",
+          "context": "暴龍第3節拿下 34 分，帶著領先進入末節；",
+          "start": 91,
+          "end": 93
+        },
+        {
+          "number": "5",
+          "status": "found",
+          "reason": "",
+          "context": "這場比賽有 5 次領先易手、7 次平手，雙",
+          "start": 140,
+          "end": 141
+        },
+        {
+          "number": "7",
+          "status": "found",
+          "reason": "",
+          "context": "這場比賽有 5 次領先易手、7 次平手，雙方都曾取得主動權",
+          "start": 148,
+          "end": 149
+        },
+        {
+          "number": "31",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆第4節攻下 31 分，暴龍只有 22 分，雷",
+          "start": 246,
+          "end": 248
+        },
+        {
+          "number": "22",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆第4節攻下 31 分，暴龍只有 22 分，雷霆單節贏了 9 分。",
+          "start": 256,
+          "end": 258
+        },
+        {
+          "number": "9",
+          "status": "confirmed",
+          "reason": "",
+          "context": "，暴龍只有 22 分，雷霆單節贏了 9 分。",
+          "start": 268,
+          "end": 269
+        },
+        {
+          "number": "47.0",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆投籃命中率為 47.0%，暴龍為 39.4%。",
+          "start": 334,
+          "end": 338
+        },
+        {
+          "number": "39.4",
+          "status": "confirmed",
+          "reason": "",
+          "context": "霆投籃命中率為 47.0%，暴龍為 39.4%。",
+          "start": 344,
+          "end": 348
+        },
+        {
+          "number": "37.0",
+          "status": "confirmed",
+          "reason": "",
+          "context": "投進可得 3 分）的命中率，雷霆為 37.0%，暴龍為 28.1%。",
+          "start": 443,
+          "end": 447
+        },
+        {
+          "number": "28.1",
+          "status": "confirmed",
+          "reason": "",
+          "context": "命中率，雷霆為 37.0%，暴龍為 28.1%。",
+          "start": 453,
+          "end": 457
+        },
+        {
+          "number": "32",
+          "status": "confirmed",
+          "reason": "",
+          "context": "er 是雷霆最主要的得分來源，攻下 32 分，投籃 19 投 13",
+          "start": 532,
+          "end": 534
+        },
+        {
+          "number": "19",
+          "status": "confirmed",
+          "reason": "",
+          "context": "要的得分來源，攻下 32 分，投籃 19 投 13 中。",
+          "start": 540,
+          "end": 542
+        },
+        {
+          "number": "13",
+          "status": "confirmed",
+          "reason": "",
+          "context": "源，攻下 32 分，投籃 19 投 13 中。",
+          "start": 545,
+          "end": 547
+        },
+        {
+          "number": "17",
+          "status": "found",
+          "reason": "",
+          "context": "Aday Mara 為雷霆拿下 17 分、12 籃板；",
+          "start": 595,
+          "end": 597
+        },
+        {
+          "number": "12",
+          "status": "review",
+          "reason": "雷霆的籃板是 42",
+          "context": "y Mara 為雷霆拿下 17 分、12 籃板；",
+          "start": 600,
+          "end": 602
+        },
+        {
+          "number": "6",
+          "status": "confirmed",
+          "reason": "",
+          "context": "red McCain 的三分球則是 6 投 4 中。",
+          "start": 626,
+          "end": 627
+        },
+        {
+          "number": "4",
+          "status": "confirmed",
+          "reason": "",
+          "context": "McCain 的三分球則是 6 投 4 中。",
+          "start": 630,
+          "end": 631
+        },
+        {
+          "number": "24",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Scottie Barnes 貢獻 24 分、14 籃板，得分與籃板",
+          "start": 690,
+          "end": 692
+        },
+        {
+          "number": "14",
+          "status": "confirmed",
+          "reason": "",
+          "context": "ie Barnes 貢獻 24 分、14 籃板，得分與籃板都扛起重任",
+          "start": 695,
+          "end": 697
+        },
+        {
+          "number": "21",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Ja'Kobe Walter 另有 21 分，是暴龍進攻的重要支援。",
+          "start": 730,
+          "end": 732
+        },
+        {
+          "number": "17",
+          "status": "confirmed",
+          "reason": "",
+          "context": "暴龍抓下 17 個進攻籃板（己方投籃未進後",
+          "start": 761,
+          "end": 763
+        },
+        {
+          "number": "20",
+          "status": "confirmed",
+          "reason": "",
+          "context": "己方投籃未進後搶回的籃板），並拿到 20 分二次進攻得分（搶回進攻籃",
+          "start": 788,
+          "end": 790
+        },
+        {
+          "number": "87.1",
+          "status": "confirmed",
+          "reason": "",
+          "context": "守的投籃）也是暴龍的亮點，命中率達 87.1%；",
+          "start": 870,
+          "end": 874
+        },
+        {
+          "number": "71.8",
+          "status": "confirmed",
+          "reason": "",
+          "context": "雷霆則為 71.8%。",
+          "start": 881,
+          "end": 885
+        }
+      ]
+    }
+  },
+  "cost_usd": 0.032832
+}

@@ -1,0 +1,921 @@
+{
+  "game_id": "0022600219",
+  "model": "gpt-4o-mini",
+  "title": "BOS 98 @ TOR 93",
+  "runs": {
+    "v1": {
+      "game_id": "0022600219",
+      "style": "analyst",
+      "prompt_version": "v1",
+      "model": "gpt-4o-mini",
+      "created_at": "2026-12-14T15:30:25+00:00",
+      "text": "## NBA賽後分析報告\n\n### 比賽概況\n在2026年11月11日，多倫多暴龍主場迎戰波士頓塞爾提克，最終塞爾提克以98比93戰勝暴龍，成功延續賽季的好表現，賽後戰績提升至10勝2負，而暴龍則降至5勝6負。\n\n### 各節得分分析\n- **第一節**：多倫多暴龍以38比29取得領先，展現出強勁的火力，尤其在進攻端掌控主導地位。\n- **第二節**：塞爾提克逐漸調整策略，並以25比23縮小分差，為後續反擊鋪路。\n- **第三節**：雙方攻勢都有些疲弱，塞爾提克以21比19獲勝，強勢抑制暴龍的得分。\n- **第四節**：塞爾提克全力以赴，最後以23比13確定勝局，展現出穩健的防守和攻擊佈局。\n\n### 數據剖析\n#### 波士頓塞爾提克\n- **得分表現**：全場得分98分，其中Jayson Tatum貢獻24分，雖然投籃表現不佳（6/21），但其罰球表現出色（10/12）。\n- **籃板**：總籃板45個，禁區得分20分，這顯示出其對籃板的掌控在比賽中至關重要。\n- **失誤控制**：儘管失誤達到18次，但隊伍在關鍵時刻的抵抗能力讓他們穩住了勝利局面。\n\n#### 多倫多暴龍\n- **得分表現**：全隊僅得93分，Ja'Kobe Walter是最大亮點，得分17分，並在三分線外表現突出（5/10）。\n- **投籃命中率**：暴龍的整體命中率只有37.6%，這在激烈的比賽中是相對較低的表現。\n- **替補表現**：替補席的表現十分可觀，貢獻42分，顯示出深度是他們的一個優勢，但首發球員的表現仍需提高。\n\n### 關鍵球員表現\n- **Jayson Tatum（塞爾提克）**：不僅得分最高，並且在助攻和阻攻方面也有顯著貢獻，成為全隊的關鍵人物。\n- **Ja'Kobe Walter（暴龍）**：雖然球隊敗北，但個人能力展現可圈可點，未來有潛力成為球隊的主要得分手。\n\n### 總結\n本場比賽，波士頓塞爾提克在調整戰略和防守端的韌性上展現了他們的實力，而多倫多暴龍則需在攻擊端尋求更穩定的表現，尤其是在面對強敵時。隨著賽季的深入，兩隊都還有機會調整和改進，繼續在聯盟中競爭。",
+      "check": {
+        "total": 29,
+        "confirmed": 22,
+        "found": 7,
+        "review": 0,
+        "items": [
+          {
+            "number": "98",
+            "status": "confirmed",
+            "reason": "",
+            "context": "場迎戰波士頓塞爾提克，最終塞爾提克以98比93戰勝暴龍，成功延續賽季",
+            "start": 60,
+            "end": 62
+          },
+          {
+            "number": "93",
+            "status": "confirmed",
+            "reason": "",
+            "context": "波士頓塞爾提克，最終塞爾提克以98比93戰勝暴龍，成功延續賽季的好表",
+            "start": 63,
+            "end": 65
+          },
+          {
+            "number": "10",
+            "status": "found",
+            "reason": "",
+            "context": "成功延續賽季的好表現，賽後戰績提升至10勝2負，而暴龍則降至5勝6負",
+            "start": 88,
+            "end": 90
+          },
+          {
+            "number": "2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "續賽季的好表現，賽後戰績提升至10勝2負，而暴龍則降至5勝6負。",
+            "start": 91,
+            "end": 92
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "後戰績提升至10勝2負，而暴龍則降至5勝6負。",
+            "start": 100,
+            "end": 101
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "績提升至10勝2負，而暴龍則降至5勝6負。",
+            "start": 102,
+            "end": 103
+          },
+          {
+            "number": "38",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 第一節：多倫多暴龍以38比29取得領先，展現出強勁的",
+            "start": 134,
+            "end": 136
+          },
+          {
+            "number": "29",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 第一節：多倫多暴龍以38比29取得領先，展現出強勁的火力，",
+            "start": 137,
+            "end": 139
+          },
+          {
+            "number": "25",
+            "status": "confirmed",
+            "reason": "",
+            "context": "第二節：塞爾提克逐漸調整策略，並以25比23縮小分差，為後續反擊鋪",
+            "start": 190,
+            "end": 192
+          },
+          {
+            "number": "23",
+            "status": "confirmed",
+            "reason": "",
+            "context": "節：塞爾提克逐漸調整策略，並以25比23縮小分差，為後續反擊鋪路。",
+            "start": 193,
+            "end": 195
+          },
+          {
+            "number": "21",
+            "status": "confirmed",
+            "reason": "",
+            "context": "三節：雙方攻勢都有些疲弱，塞爾提克以21比19獲勝，強勢抑制暴龍的得",
+            "start": 234,
+            "end": 236
+          },
+          {
+            "number": "19",
+            "status": "confirmed",
+            "reason": "",
+            "context": "雙方攻勢都有些疲弱，塞爾提克以21比19獲勝，強勢抑制暴龍的得分。",
+            "start": 237,
+            "end": 239
+          },
+          {
+            "number": "23",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 第四節：塞爾提克全力以赴，最後以23比13確定勝局，展現出穩健的",
+            "start": 275,
+            "end": 277
+          },
+          {
+            "number": "13",
+            "status": "confirmed",
+            "reason": "",
+            "context": "四節：塞爾提克全力以赴，最後以23比13確定勝局，展現出穩健的防守和",
+            "start": 278,
+            "end": 280
+          },
+          {
+            "number": "98",
+            "status": "found",
+            "reason": "",
+            "context": "- 得分表現：全場得分98分，其中Jayson Tat",
+            "start": 338,
+            "end": 340
+          },
+          {
+            "number": "24",
+            "status": "confirmed",
+            "reason": "",
+            "context": "分，其中Jayson Tatum貢獻24分，雖然投籃表現不佳（6/2",
+            "start": 358,
+            "end": 360
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "tum貢獻24分，雖然投籃表現不佳（6/21），但其罰球表現出色（",
+            "start": 371,
+            "end": 372
+          },
+          {
+            "number": "21",
+            "status": "confirmed",
+            "reason": "",
+            "context": "m貢獻24分，雖然投籃表現不佳（6/21），但其罰球表現出色（10/",
+            "start": 373,
+            "end": 375
+          },
+          {
+            "number": "10",
+            "status": "confirmed",
+            "reason": "",
+            "context": "不佳（6/21），但其罰球表現出色（10/12）。",
+            "start": 386,
+            "end": 388
+          },
+          {
+            "number": "12",
+            "status": "confirmed",
+            "reason": "",
+            "context": "6/21），但其罰球表現出色（10/12）。",
+            "start": 389,
+            "end": 391
+          },
+          {
+            "number": "45",
+            "status": "found",
+            "reason": "",
+            "context": "- 籃板：總籃板45個，禁區得分20分，這顯示出",
+            "start": 406,
+            "end": 408
+          },
+          {
+            "number": "20",
+            "status": "found",
+            "reason": "",
+            "context": "- 籃板：總籃板45個，禁區得分20分，這顯示出其對籃板的掌控在",
+            "start": 414,
+            "end": 416
+          },
+          {
+            "number": "18",
+            "status": "found",
+            "reason": "",
+            "context": "- 失誤控制：儘管失誤達到18次，但隊伍在關鍵時刻的抵抗能",
+            "start": 456,
+            "end": 458
+          },
+          {
+            "number": "93",
+            "status": "found",
+            "reason": "",
+            "context": "- 得分表現：全隊僅得93分，Ja'Kobe Walt",
+            "start": 512,
+            "end": 514
+          },
+          {
+            "number": "17",
+            "status": "confirmed",
+            "reason": "",
+            "context": "obe Walter是最大亮點，得分17分，並在三分線外表現突出（5",
+            "start": 538,
+            "end": 540
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "，得分17分，並在三分線外表現突出（5/10）。",
+            "start": 553,
+            "end": 554
+          },
+          {
+            "number": "10",
+            "status": "confirmed",
+            "reason": "",
+            "context": "分17分，並在三分線外表現突出（5/10）。",
+            "start": 555,
+            "end": 557
+          },
+          {
+            "number": "37.6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 投籃命中率：暴龍的整體命中率只有37.6%，這在激烈的比賽中是相對較",
+            "start": 582,
+            "end": 586
+          },
+          {
+            "number": "42",
+            "status": "found",
+            "reason": "",
+            "context": "替補表現：替補席的表現十分可觀，貢獻42分，顯示出深度是他們的一個優",
+            "start": 630,
+            "end": 632
+          }
+        ]
+      },
+      "usage": {
+        "input": 2085,
+        "output": 774
+      },
+      "draft": null,
+      "cost_usd": 0.00077715
+    },
+    "v2": {
+      "game_id": "0022600219",
+      "style": "analyst",
+      "prompt_version": "v2",
+      "model": "gpt-4o-mini",
+      "created_at": "2026-12-14T15:30:39+00:00",
+      "text": "# 多倫多暴龍小敗波士頓塞爾提克 濃厚競爭卻未能制勝\n## 賽事總結\n在2026年11月11日的比賽中，多倫多暴龍在主場迎戰波士頓塞爾提克。儘管暴龍曾在比賽中建立高達22分的領先優勢，但最終以93比98落敗。塞爾提克的戰績隨之提升至10勝2負，暴龍則為5勝6負。\n\n## 勝負關鍵\n1. **罰球命中率**：塞爾提克在罰球方面表現出色，以24個罰球中的28個命中率達到85.7%。相對來說，暴龍的罰球命中率僅為72.2%，讓他們在關鍵時刻未能有效得分。\n   \n2. **替補陣容的影響**：塞爾提克的替補得分達到30分，雖然暴龍的替補表現也強勁，取得42分，但塞爾提克的替補在防守端的表現更加出色，有效壓制了暴龍的主要攻勢。\n\n3. **失誤控制**：塞爾提克的失誤數為18次，雖然較高，但暴龍的失誤數卻更為可觀，達到14次，這使得他們在攻防轉換中失去寶貴的得分機會。\n\n## 關鍵球員\n在塞爾提克方面，Jayson Tatum雖然投籃命中率不佳（6/21），卻仍貢獻24分，並且以8次助攻和7個籃板的全面表現支持球隊。而Derrick White則展現出高效的攻擊與防守，得到19分、7次助攻及4次阻攻，成為球隊致勝關鍵之一。\n\n對於暴龍，Ja'Kobe Walter是最具威脅的球員，表現出色，得到17分，且從三分線外命中5球（5/10）。然而，他的正負值為-16，顯示在場上的防守影響了球隊整體表現。\n\n## 數據亮點\n- **投籃命中率**：塞爾提克投籃命中率為41.1%，暴龍則為37.6%，這顯示塞爾提克在進攻效率上佔有優勢。\n- **籃板數**：兩隊籃板數相近，塞爾提克以45個籃板略勝暴龍42個，但暴龍的進攻籃板數為12個，顯示出在二次進攻的努力。\n- **三分球表現**：兩隊的三分線命中率相近，塞爾提克34.0%（14/40），暴龍37.2%（16/43），但整體得分數據顯示暴龍在進攻端依賴更多的跳投。\n\n## 結語\n這場比賽展現了兩隊的激烈競爭，儘管暴龍在某些段落有優勢，但隨著比賽進行，塞爾提克的穩定表現和關鍵時刻的罰球命中率最終決定了比賽的勝負。雖然暴龍在替補得分上有顯著表現，但若要提升競爭力，減少失誤和加強防守仍是當前的首要任務。在接下來的賽季中，他們需要找到方法來穩定自己的表現，尤其是在面對強隊的對抗時。",
+      "check": {
+        "total": 39,
+        "confirmed": 38,
+        "found": 0,
+        "review": 1,
+        "items": [
+          {
+            "number": "22",
+            "status": "confirmed",
+            "reason": "",
+            "context": "儘管暴龍曾在比賽中建立高達22分的領先優勢，但最終以93比",
+            "start": 83,
+            "end": 85
+          },
+          {
+            "number": "93",
+            "status": "confirmed",
+            "reason": "",
+            "context": "中建立高達22分的領先優勢，但最終以93比98落敗。",
+            "start": 96,
+            "end": 98
+          },
+          {
+            "number": "98",
+            "status": "confirmed",
+            "reason": "",
+            "context": "高達22分的領先優勢，但最終以93比98落敗。",
+            "start": 99,
+            "end": 101
+          },
+          {
+            "number": "10",
+            "status": "confirmed",
+            "reason": "",
+            "context": "塞爾提克的戰績隨之提升至10勝2負，暴龍則為5勝6負。",
+            "start": 116,
+            "end": 118
+          },
+          {
+            "number": "2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "塞爾提克的戰績隨之提升至10勝2負，暴龍則為5勝6負。",
+            "start": 119,
+            "end": 120
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "的戰績隨之提升至10勝2負，暴龍則為5勝6負。",
+            "start": 126,
+            "end": 127
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "績隨之提升至10勝2負，暴龍則為5勝6負。",
+            "start": 128,
+            "end": 129
+          },
+          {
+            "number": "24",
+            "status": "confirmed",
+            "reason": "",
+            "context": "中率：塞爾提克在罰球方面表現出色，以24個罰球中的28個命中率達到8",
+            "start": 169,
+            "end": 171
+          },
+          {
+            "number": "28",
+            "status": "confirmed",
+            "reason": "",
+            "context": "在罰球方面表現出色，以24個罰球中的28個命中率達到85.7%。",
+            "start": 176,
+            "end": 178
+          },
+          {
+            "number": "85.7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "色，以24個罰球中的28個命中率達到85.7%。",
+            "start": 184,
+            "end": 188
+          },
+          {
+            "number": "72.2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "相對來說，暴龍的罰球命中率僅為72.2%，讓他們在關鍵時刻未能有效",
+            "start": 205,
+            "end": 209
+          },
+          {
+            "number": "30",
+            "status": "confirmed",
+            "reason": "",
+            "context": "補陣容的影響：塞爾提克的替補得分達到30分，雖然暴龍的替補表現也強勁",
+            "start": 257,
+            "end": 259
+          },
+          {
+            "number": "42",
+            "status": "confirmed",
+            "reason": "",
+            "context": "0分，雖然暴龍的替補表現也強勁，取得42分，但塞爾提克的替補在防守端",
+            "start": 276,
+            "end": 278
+          },
+          {
+            "number": "18",
+            "status": "confirmed",
+            "reason": "",
+            "context": "3. 失誤控制：塞爾提克的失誤數為18次，雖然較高，但暴龍的失誤數",
+            "start": 336,
+            "end": 338
+          },
+          {
+            "number": "14",
+            "status": "confirmed",
+            "reason": "",
+            "context": "較高，但暴龍的失誤數卻更為可觀，達到14次，這使得他們在攻防轉換中失",
+            "start": 360,
+            "end": 362
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "on Tatum雖然投籃命中率不佳（6/21），卻仍貢獻24分，並",
+            "start": 425,
+            "end": 426
+          },
+          {
+            "number": "21",
+            "status": "confirmed",
+            "reason": "",
+            "context": "Tatum雖然投籃命中率不佳（6/21），卻仍貢獻24分，並且以8",
+            "start": 427,
+            "end": 429
+          },
+          {
+            "number": "24",
+            "status": "confirmed",
+            "reason": "",
+            "context": "投籃命中率不佳（6/21），卻仍貢獻24分，並且以8次助攻和7個籃板",
+            "start": 435,
+            "end": 437
+          },
+          {
+            "number": "8",
+            "status": "confirmed",
+            "reason": "",
+            "context": "（6/21），卻仍貢獻24分，並且以8次助攻和7個籃板的全面表現支",
+            "start": 442,
+            "end": 443
+          },
+          {
+            "number": "7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "），卻仍貢獻24分，並且以8次助攻和7個籃板的全面表現支持球隊。",
+            "start": 447,
+            "end": 448
+          },
+          {
+            "number": "19",
+            "status": "confirmed",
+            "reason": "",
+            "context": "ite則展現出高效的攻擊與防守，得到19分、7次助攻及4次阻攻，成為",
+            "start": 490,
+            "end": 492
+          },
+          {
+            "number": "7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "展現出高效的攻擊與防守，得到19分、7次助攻及4次阻攻，成為球隊致",
+            "start": 494,
+            "end": 495
+          },
+          {
+            "number": "4",
+            "status": "confirmed",
+            "reason": "",
+            "context": "的攻擊與防守，得到19分、7次助攻及4次阻攻，成為球隊致勝關鍵之一",
+            "start": 499,
+            "end": 500
+          },
+          {
+            "number": "17",
+            "status": "confirmed",
+            "reason": "",
+            "context": "er是最具威脅的球員，表現出色，得到17分，且從三分線外命中5球（5",
+            "start": 552,
+            "end": 554
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "現出色，得到17分，且從三分線外命中5球（5/10）。",
+            "start": 564,
+            "end": 565
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "，得到17分，且從三分線外命中5球（5/10）。",
+            "start": 567,
+            "end": 568
+          },
+          {
+            "number": "10",
+            "status": "confirmed",
+            "reason": "",
+            "context": "到17分，且從三分線外命中5球（5/10）。",
+            "start": 569,
+            "end": 571
+          },
+          {
+            "number": "16",
+            "status": "confirmed",
+            "reason": "",
+            "context": "然而，他的正負值為-16，顯示在場上的防守影響了球隊",
+            "start": 583,
+            "end": 585
+          },
+          {
+            "number": "41.1",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 投籃命中率：塞爾提克投籃命中率為41.1%，暴龍則為37.6%，這顯",
+            "start": 636,
+            "end": 640
+          },
+          {
+            "number": "37.6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "提克投籃命中率為41.1%，暴龍則為37.6%，這顯示塞爾提克在進攻效率",
+            "start": 646,
+            "end": 650
+          },
+          {
+            "number": "45",
+            "status": "confirmed",
+            "reason": "",
+            "context": "籃板數：兩隊籃板數相近，塞爾提克以45個籃板略勝暴龍42個，但暴龍",
+            "start": 694,
+            "end": 696
+          },
+          {
+            "number": "42",
+            "status": "confirmed",
+            "reason": "",
+            "context": "數相近，塞爾提克以45個籃板略勝暴龍42個，但暴龍的進攻籃板數為12",
+            "start": 703,
+            "end": 705
+          },
+          {
+            "number": "12",
+            "status": "confirmed",
+            "reason": "",
+            "context": "略勝暴龍42個，但暴龍的進攻籃板數為12個，顯示出在二次進攻的努力。",
+            "start": 717,
+            "end": 719
+          },
+          {
+            "number": "34.0",
+            "status": "review",
+            "reason": "數據中沒有這個百分比（捏造，或 AI 自行換算）",
+            "context": "現：兩隊的三分線命中率相近，塞爾提克34.0%（14/40），暴龍37.",
+            "start": 762,
+            "end": 766
+          },
+          {
+            "number": "14",
+            "status": "confirmed",
+            "reason": "",
+            "context": "分線命中率相近，塞爾提克34.0%（14/40），暴龍37.2%（1",
+            "start": 768,
+            "end": 770
+          },
+          {
+            "number": "40",
+            "status": "confirmed",
+            "reason": "",
+            "context": "中率相近，塞爾提克34.0%（14/40），暴龍37.2%（16/4",
+            "start": 771,
+            "end": 773
+          },
+          {
+            "number": "37.2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "爾提克34.0%（14/40），暴龍37.2%（16/43），但整體得分",
+            "start": 777,
+            "end": 781
+          },
+          {
+            "number": "16",
+            "status": "confirmed",
+            "reason": "",
+            "context": "0%（14/40），暴龍37.2%（16/43），但整體得分數據顯示",
+            "start": 783,
+            "end": 785
+          },
+          {
+            "number": "43",
+            "status": "confirmed",
+            "reason": "",
+            "context": "14/40），暴龍37.2%（16/43），但整體得分數據顯示暴龍在",
+            "start": 786,
+            "end": 788
+          }
+        ]
+      },
+      "usage": {
+        "input": 2459,
+        "output": 892
+      },
+      "draft": null,
+      "cost_usd": 0.00090405
+    },
+    "v3": {
+      "game_id": "0022600219",
+      "style": "analyst",
+      "prompt_version": "v3",
+      "model": "gpt-4o-mini",
+      "created_at": "2026-12-14T15:30:53+00:00",
+      "text": "# 塞爾提克艱險取勝，暴龍心碎落敗\n\n## 賽事總結\n在2026年11月11日的比賽中，波士頓塞爾提克以98比93戰勝多倫多暴龍，賽後塞爾提克的戰績提升至10勝2負，而暴龍則變為5勝6負。本場比賽中，塞爾提克的防守在關鍵時刻發揮了重要作用，使得暴龍在最後一節的得分大幅減少，最終逆轉勝出。\n\n## 勝負關鍵\n1. **第四節防守表現**：在第四節中，塞爾提克以23比13取得了顯著的優勢，使得暴龍在這一節的得分被大幅限制，塞爾提克在防守上的調整是取勝的關鍵。\n2. **籃板控制**：整場比賽中，塞爾提克獲得45個籃板，相較於暴龍的42個籃板，多出3個籃板，尤其在關鍵時期的防守籃板上，是確保後場穩定的重要因素。\n3. **罰球表現**：塞爾提克的罰球命中率高達85.7%，以24中28的表現遠超過暴龍的72.2%（13中18），這在比賽的關鍵時刻提供了額外的保險分。\n\n## 關鍵球員\n在本場比賽中，Jayson Tatum展現了領袖的風範，取得24分、7籃板和8助攻的全面數據。此外，Derrick White也為隊伍貢獻了重要的19分和7助攻，成為攻擊端的另一把利刃。而在暴龍方面，Ja'Kobe Walter的17分是全隊最高，但只能仰賴個別表現無法帶領團隊取勝。\n\n## 數據亮點\n- **得分比較**：波士頓塞爾提克得分98分，多倫多暴龍得93分，塞爾提克領先5分。\n- **籃板數據**：塞爾提克獲得45個籃板，暴龍42個，塞爾提克多出3個籃板。\n- **進攻籃板**：暴龍的進攻籃板數為12，比塞爾提克的9多出3個。\n- **助攻情況**：暴龍的助攻為26次，略高於塞爾提克的22次，展現了其整體協調能力。\n- **快攻得分**：暴龍在快攻得分上明顯佔優，獲得18分，而塞爾提克僅有6分，顯示了暴龍在轉換進攻方面的優勢。\n- **失誤數據**：塞爾提克的失誤較多，共18次，而暴龍則有14次，這是一個需要改善的地方。\n\n## 結語\n這場比賽展現了波士頓塞爾提克的堅韌與調整能力，即使在球場一度落後，他們依然能找到勝利的路徑。而多倫多暴龍在面對強敵時雖然展現了不俗的實力，但在關鍵時刻的得分不穩定最終導致失利。隨著賽季的深入，暴龍需要更好地調整他們的進攻策略，特別是在決勝關頭的表現上。",
+      "check": {
+        "total": 38,
+        "confirmed": 38,
+        "found": 0,
+        "review": 0,
+        "items": [
+          {
+            "number": "98",
+            "status": "confirmed",
+            "reason": "",
+            "context": "1月11日的比賽中，波士頓塞爾提克以98比93戰勝多倫多暴龍，賽後塞",
+            "start": 52,
+            "end": 54
+          },
+          {
+            "number": "93",
+            "status": "confirmed",
+            "reason": "",
+            "context": "1日的比賽中，波士頓塞爾提克以98比93戰勝多倫多暴龍，賽後塞爾提克",
+            "start": 55,
+            "end": 57
+          },
+          {
+            "number": "10",
+            "status": "confirmed",
+            "reason": "",
+            "context": "多倫多暴龍，賽後塞爾提克的戰績提升至10勝2負，而暴龍則變為5勝6負",
+            "start": 77,
+            "end": 79
+          },
+          {
+            "number": "2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "暴龍，賽後塞爾提克的戰績提升至10勝2負，而暴龍則變為5勝6負。",
+            "start": 80,
+            "end": 81
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "的戰績提升至10勝2負，而暴龍則變為5勝6負。",
+            "start": 89,
+            "end": 90
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "績提升至10勝2負，而暴龍則變為5勝6負。",
+            "start": 91,
+            "end": 92
+          },
+          {
+            "number": "23",
+            "status": "confirmed",
+            "reason": "",
+            "context": "四節防守表現：在第四節中，塞爾提克以23比13取得了顯著的優勢，使得",
+            "start": 180,
+            "end": 182
+          },
+          {
+            "number": "13",
+            "status": "confirmed",
+            "reason": "",
+            "context": "守表現：在第四節中，塞爾提克以23比13取得了顯著的優勢，使得暴龍在",
+            "start": 183,
+            "end": 185
+          },
+          {
+            "number": "45",
+            "status": "confirmed",
+            "reason": "",
+            "context": "籃板控制：整場比賽中，塞爾提克獲得45個籃板，相較於暴龍的42個籃",
+            "start": 254,
+            "end": 256
+          },
+          {
+            "number": "42",
+            "status": "confirmed",
+            "reason": "",
+            "context": "塞爾提克獲得45個籃板，相較於暴龍的42個籃板，多出3個籃板，尤其在",
+            "start": 266,
+            "end": 268
+          },
+          {
+            "number": "3",
+            "status": "confirmed",
+            "reason": "",
+            "context": "個籃板，相較於暴龍的42個籃板，多出3個籃板，尤其在關鍵時期的防守",
+            "start": 274,
+            "end": 275
+          },
+          {
+            "number": "85.7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "罰球表現：塞爾提克的罰球命中率高達85.7%，以24中28的表現遠超過",
+            "start": 331,
+            "end": 335
+          },
+          {
+            "number": "24",
+            "status": "confirmed",
+            "reason": "",
+            "context": "爾提克的罰球命中率高達85.7%，以24中28的表現遠超過暴龍的72",
+            "start": 338,
+            "end": 340
+          },
+          {
+            "number": "28",
+            "status": "confirmed",
+            "reason": "",
+            "context": "的罰球命中率高達85.7%，以24中28的表現遠超過暴龍的72.2%",
+            "start": 341,
+            "end": 343
+          },
+          {
+            "number": "72.2",
+            "status": "confirmed",
+            "reason": "",
+            "context": "7%，以24中28的表現遠超過暴龍的72.2%（13中18），這在比賽的",
+            "start": 352,
+            "end": 356
+          },
+          {
+            "number": "13",
+            "status": "confirmed",
+            "reason": "",
+            "context": "中28的表現遠超過暴龍的72.2%（13中18），這在比賽的關鍵時刻",
+            "start": 358,
+            "end": 360
+          },
+          {
+            "number": "18",
+            "status": "confirmed",
+            "reason": "",
+            "context": "的表現遠超過暴龍的72.2%（13中18），這在比賽的關鍵時刻提供了",
+            "start": 361,
+            "end": 363
+          },
+          {
+            "number": "24",
+            "status": "confirmed",
+            "reason": "",
+            "context": "n Tatum展現了領袖的風範，取得24分、7籃板和8助攻的全面數據",
+            "start": 424,
+            "end": 426
+          },
+          {
+            "number": "7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "tum展現了領袖的風範，取得24分、7籃板和8助攻的全面數據。",
+            "start": 428,
+            "end": 429
+          },
+          {
+            "number": "8",
+            "status": "confirmed",
+            "reason": "",
+            "context": "現了領袖的風範，取得24分、7籃板和8助攻的全面數據。",
+            "start": 432,
+            "end": 433
+          },
+          {
+            "number": "19",
+            "status": "confirmed",
+            "reason": "",
+            "context": "ck White也為隊伍貢獻了重要的19分和7助攻，成為攻擊端的另一",
+            "start": 467,
+            "end": 469
+          },
+          {
+            "number": "7",
+            "status": "confirmed",
+            "reason": "",
+            "context": "hite也為隊伍貢獻了重要的19分和7助攻，成為攻擊端的另一把利刃",
+            "start": 471,
+            "end": 472
+          },
+          {
+            "number": "17",
+            "status": "confirmed",
+            "reason": "",
+            "context": "方面，Ja'Kobe Walter的17分是全隊最高，但只能仰賴個別",
+            "start": 509,
+            "end": 511
+          },
+          {
+            "number": "98",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 得分比較：波士頓塞爾提克得分98分，多倫多暴龍得93分，塞爾",
+            "start": 566,
+            "end": 568
+          },
+          {
+            "number": "93",
+            "status": "confirmed",
+            "reason": "",
+            "context": "士頓塞爾提克得分98分，多倫多暴龍得93分，塞爾提克領先5分。",
+            "start": 576,
+            "end": 578
+          },
+          {
+            "number": "5",
+            "status": "confirmed",
+            "reason": "",
+            "context": "分，多倫多暴龍得93分，塞爾提克領先5分。",
+            "start": 586,
+            "end": 587
+          },
+          {
+            "number": "45",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 籃板數據：塞爾提克獲得45個籃板，暴龍42個，塞爾提克",
+            "start": 607,
+            "end": 609
+          },
+          {
+            "number": "42",
+            "status": "confirmed",
+            "reason": "",
+            "context": "板數據：塞爾提克獲得45個籃板，暴龍42個，塞爾提克多出3個籃板。",
+            "start": 615,
+            "end": 617
+          },
+          {
+            "number": "3",
+            "status": "confirmed",
+            "reason": "",
+            "context": "45個籃板，暴龍42個，塞爾提克多出3個籃板。",
+            "start": 625,
+            "end": 626
+          },
+          {
+            "number": "12",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 進攻籃板：暴龍的進攻籃板數為12，比塞爾提克的9多出3個。",
+            "start": 651,
+            "end": 653
+          },
+          {
+            "number": "9",
+            "status": "confirmed",
+            "reason": "",
+            "context": "暴龍的進攻籃板數為12，比塞爾提克的9多出3個。",
+            "start": 660,
+            "end": 661
+          },
+          {
+            "number": "3",
+            "status": "confirmed",
+            "reason": "",
+            "context": "進攻籃板數為12，比塞爾提克的9多出3個。",
+            "start": 663,
+            "end": 664
+          },
+          {
+            "number": "26",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 助攻情況：暴龍的助攻為26次，略高於塞爾提克的22次，",
+            "start": 684,
+            "end": 686
+          },
+          {
+            "number": "22",
+            "status": "confirmed",
+            "reason": "",
+            "context": "暴龍的助攻為26次，略高於塞爾提克的22次，展現了其整體協調能力。",
+            "start": 696,
+            "end": 698
+          },
+          {
+            "number": "18",
+            "status": "confirmed",
+            "reason": "",
+            "context": "得分：暴龍在快攻得分上明顯佔優，獲得18分，而塞爾提克僅有6分，顯示",
+            "start": 738,
+            "end": 740
+          },
+          {
+            "number": "6",
+            "status": "confirmed",
+            "reason": "",
+            "context": "明顯佔優，獲得18分，而塞爾提克僅有6分，顯示了暴龍在轉換進攻方面",
+            "start": 749,
+            "end": 750
+          },
+          {
+            "number": "18",
+            "status": "confirmed",
+            "reason": "",
+            "context": "- 失誤數據：塞爾提克的失誤較多，共18次，而暴龍則有14次，這是一",
+            "start": 791,
+            "end": 793
+          },
+          {
+            "number": "14",
+            "status": "confirmed",
+            "reason": "",
+            "context": "提克的失誤較多，共18次，而暴龍則有14次，這是一個需要改善的地方。",
+            "start": 800,
+            "end": 802
+          }
+        ]
+      },
+      "usage": {
+        "input": 3509,
+        "output": 858
+      },
+      "draft": null,
+      "cost_usd": 0.00104115
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#C2410C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F2EF"
+textColor = "#16181B"
+baseRadius = "6px"
+font = "'Noto Sans TC':https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap, 'PingFang TC', 'Microsoft JhengHei', sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#16181B"
+secondaryBackgroundColor = "#25282D"
+textColor = "#F4F2EF"
+primaryColor = "#F97316"
+borderColor = "#3A3E45"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

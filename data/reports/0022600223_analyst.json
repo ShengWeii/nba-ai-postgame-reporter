@@ -1,0 +1,606 @@
+{
+  "game_id": "0022600223",
+  "style": "analyst",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:35:50+00:00",
+  "text": "# 籃網外線與籃板全面壓制，145 比 111 擊敗鵜鶘\n\n## 賽事總結\n籃網客場以 145 比 111 擊敗鵜鶘，首節以 39 比 25 建立 14 分優勢，是全場分差最大的單節。鵜鶘第 2 節攻下 41 分，籃網仍以 44 分回應，半場領先 17 分；第 3 節鵜鶘僅得 15 分，籃網將優勢擴大至 26 分。全場僅有 1 次領先易手，籃網最大領先達 41 分。\n\n## 勝負關鍵\n1. **外線產量與效率同步領先。**籃網三分球 41 投 20 中、命中率 48.8%，鵜鶘為 30 投 12 中、40.0%。籃網多命中 8 記三分，整體投籃命中率也以 57.0% 高於鵜鶘的 44.2%，投射差距是勝負主軸。\n2. **籃板與禁區優勢形成支撐。**籃網籃板以 42 比 28 領先，禁區得分以 50 比 38 占優。進攻籃板雖僅多 2 個，二次進攻得分卻以 21 比 15 領先，外線之外仍有穩定得分來源。\n3. **傳導與失誤轉換更有產出。**籃網助攻 30 次，較鵜鶘多 10 次；失誤 13 次，鵜鶘則有 16 次。鵜鶘抄截以 10 比 8 占優，但失誤轉換得分反由籃網以 23 比 19 領先，抄截優勢未反映成更高產出。\n\n## 關鍵球員\nMichael Porter Jr. 與 Egor Dëmin 各得 22 分，分別投進 4 記三分；Dëmin 投籃 8 投 5 中、罰球 10 投 8 中，效率突出。Day'Ron Sharpe 以 6 投 5 中貢獻 15 分，另有 5 助攻、4 阻攻；Danny Wolf 則拿下 10 分、11 籃板，支撐籃網籃板優勢。\n\n鵜鶘的 Zion Williamson 攻下 29 分，投籃 14 投 8 中、罰球 14 投 12 中，但 Dejounte Murray 僅得 5 分，Herbert Jones 為 6 投 1 中、2 分，先發火力未能與籃網抗衡。\n\n## 數據亮點\n籃網替補得分 59 分，鵜鶘也有 57 分，差距僅 2 分，並非這場大比分結果的主要分野。Moritz Wagner 與 Noah Clowney 各得 16 分，投籃分別為 8 投 6 中、7 投 5 中。鵜鶘快攻得分以 17 比 14 領先，同樣不足以抵銷投射與籃板劣勢。\n\n## 結語\n籃網的 34 分勝差，核心在於投籃命中率高出 12.8 個百分點，以及籃板多出 14 個。鵜鶘雖有 Williamson 的得分與替補支援，仍未能填補團隊效率上的落差。",
+  "check": {
+    "total": 73,
+    "confirmed": 65,
+    "found": 8,
+    "review": 0,
+    "items": [
+      {
+        "number": "145",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 籃網外線與籃板全面壓制，145 比 111 擊敗鵜鶘",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網外線與籃板全面壓制，145 比 111 擊敗鵜鶘",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "number": "145",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網客場以 145 比 111 擊敗鵜鶘，首節",
+        "start": 44,
+        "end": 47
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網客場以 145 比 111 擊敗鵜鶘，首節以 39 比",
+        "start": 50,
+        "end": 53
+      },
+      {
+        "number": "39",
+        "status": "confirmed",
+        "reason": "",
+        "context": "45 比 111 擊敗鵜鶘，首節以 39 比 25 建立 14 分優",
+        "start": 63,
+        "end": 65
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "111 擊敗鵜鶘，首節以 39 比 25 建立 14 分優勢，是全場",
+        "start": 68,
+        "end": 70
+      },
+      {
+        "number": "14",
+        "status": "found",
+        "reason": "",
+        "context": "鵜鶘，首節以 39 比 25 建立 14 分優勢，是全場分差最大的單",
+        "start": 74,
+        "end": 76
+      },
+      {
+        "number": "41",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘第 2 節攻下 41 分，籃網仍以 44 分回應",
+        "start": 102,
+        "end": 104
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "第 2 節攻下 41 分，籃網仍以 44 分回應，半場領先 17 分",
+        "start": 112,
+        "end": 114
+      },
+      {
+        "number": "17",
+        "status": "found",
+        "reason": "",
+        "context": "，籃網仍以 44 分回應，半場領先 17 分；",
+        "start": 124,
+        "end": 126
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "第 3 節鵜鶘僅得 15 分，籃網將優勢擴大至 26",
+        "start": 139,
+        "end": 141
+      },
+      {
+        "number": "26",
+        "status": "found",
+        "reason": "",
+        "context": "鶘僅得 15 分，籃網將優勢擴大至 26 分。",
+        "start": 153,
+        "end": 155
+      },
+      {
+        "number": "1",
+        "status": "found",
+        "reason": "",
+        "context": "全場僅有 1 次領先易手，籃網最大領先達",
+        "start": 163,
+        "end": 164
+      },
+      {
+        "number": "41",
+        "status": "confirmed",
+        "reason": "",
+        "context": "有 1 次領先易手，籃網最大領先達 41 分。",
+        "start": 179,
+        "end": 181
+      },
+      {
+        "number": "41",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網三分球 41 投 20 中、命中率 48",
+        "start": 219,
+        "end": 221
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網三分球 41 投 20 中、命中率 48.8%，鵜",
+        "start": 224,
+        "end": 226
+      },
+      {
+        "number": "48.8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "三分球 41 投 20 中、命中率 48.8%，鵜鶘為 30 投 12",
+        "start": 233,
+        "end": 237
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "0 中、命中率 48.8%，鵜鶘為 30 投 12 中、40.0%。",
+        "start": 243,
+        "end": 245
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "中率 48.8%，鵜鶘為 30 投 12 中、40.0%。",
+        "start": 248,
+        "end": 250
+      },
+      {
+        "number": "40.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": ".8%，鵜鶘為 30 投 12 中、40.0%。",
+        "start": 253,
+        "end": 257
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網多命中 8 記三分，整體投籃命中率也以",
+        "start": 265,
+        "end": 266
+      },
+      {
+        "number": "57.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "中 8 記三分，整體投籃命中率也以 57.0% 高於鵜鶘的 44.2%，",
+        "start": 281,
+        "end": 285
+      },
+      {
+        "number": "44.2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "命中率也以 57.0% 高於鵜鶘的 44.2%，投射差距是勝負主軸。",
+        "start": 293,
+        "end": 297
+      },
+      {
+        "number": "42",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網籃板以 42 比 28 領先，禁區得分以",
+        "start": 335,
+        "end": 337
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網籃板以 42 比 28 領先，禁區得分以 50 比",
+        "start": 340,
+        "end": 342
+      },
+      {
+        "number": "50",
+        "status": "confirmed",
+        "reason": "",
+        "context": "42 比 28 領先，禁區得分以 50 比 38 占優。",
+        "start": 352,
+        "end": 354
+      },
+      {
+        "number": "38",
+        "status": "confirmed",
+        "reason": "",
+        "context": "28 領先，禁區得分以 50 比 38 占優。",
+        "start": 357,
+        "end": 359
+      },
+      {
+        "number": "2",
+        "status": "found",
+        "reason": "",
+        "context": "進攻籃板雖僅多 2 個，二次進攻得分卻以 21",
+        "start": 371,
+        "end": 372
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "板雖僅多 2 個，二次進攻得分卻以 21 比 15 領先，外線之外仍",
+        "start": 384,
+        "end": 386
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "2 個，二次進攻得分卻以 21 比 15 領先，外線之外仍有穩定得分",
+        "start": 389,
+        "end": 391
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網助攻 30 次，較鵜鶘多 10 次；",
+        "start": 433,
+        "end": 435
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網助攻 30 次，較鵜鶘多 10 次；",
+        "start": 443,
+        "end": 445
+      },
+      {
+        "number": "13",
+        "status": "found",
+        "reason": "",
+        "context": "失誤 13 次，鵜鶘則有 16 次。",
+        "start": 451,
+        "end": 453
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "失誤 13 次，鵜鶘則有 16 次。",
+        "start": 461,
+        "end": 463
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘抄截以 10 比 8 占優，但失誤轉換得",
+        "start": 472,
+        "end": 474
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘抄截以 10 比 8 占優，但失誤轉換得分反由籃",
+        "start": 477,
+        "end": 478
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "8 占優，但失誤轉換得分反由籃網以 23 比 19 領先，抄截優勢未",
+        "start": 495,
+        "end": 497
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "但失誤轉換得分反由籃網以 23 比 19 領先，抄截優勢未反映成更高",
+        "start": 500,
+        "end": 502
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": ". 與 Egor Dëmin 各得 22 分，分別投進 4 記三分；",
+        "start": 564,
+        "end": 566
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ëmin 各得 22 分，分別投進 4 記三分；",
+        "start": 574,
+        "end": 575
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Dëmin 投籃 8 投 5 中、罰球 10 投",
+        "start": 589,
+        "end": 590
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Dëmin 投籃 8 投 5 中、罰球 10 投 8 中",
+        "start": 593,
+        "end": 594
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "min 投籃 8 投 5 中、罰球 10 投 8 中，效率突出。",
+        "start": 600,
+        "end": 602
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃 8 投 5 中、罰球 10 投 8 中，效率突出。",
+        "start": 605,
+        "end": 606
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Day'Ron Sharpe 以 6 投 5 中貢獻 15 分，",
+        "start": 631,
+        "end": 632
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "'Ron Sharpe 以 6 投 5 中貢獻 15 分，另有 5",
+        "start": 635,
+        "end": 636
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "harpe 以 6 投 5 中貢獻 15 分，另有 5 助攻、4 阻",
+        "start": 641,
+        "end": 643
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "6 投 5 中貢獻 15 分，另有 5 助攻、4 阻攻；",
+        "start": 649,
+        "end": 650
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "中貢獻 15 分，另有 5 助攻、4 阻攻；",
+        "start": 654,
+        "end": 655
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Danny Wolf 則拿下 10 分、11 籃板，支撐籃網籃",
+        "start": 674,
+        "end": 676
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "nny Wolf 則拿下 10 分、11 籃板，支撐籃網籃板優勢。",
+        "start": 679,
+        "end": 681
+      },
+      {
+        "number": "29",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ion Williamson 攻下 29 分，投籃 14 投 8 中",
+        "start": 719,
+        "end": 721
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "iamson 攻下 29 分，投籃 14 投 8 中、罰球 14 投",
+        "start": 727,
+        "end": 729
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "n 攻下 29 分，投籃 14 投 8 中、罰球 14 投 12",
+        "start": 732,
+        "end": 733
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分，投籃 14 投 8 中、罰球 14 投 12 中，但 Dejo",
+        "start": 739,
+        "end": 741
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "14 投 8 中、罰球 14 投 12 中，但 Dejounte",
+        "start": 744,
+        "end": 746
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ejounte Murray 僅得 5 分，Herbert Jon",
+        "start": 770,
+        "end": 771
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分，Herbert Jones 為 6 投 1 中、2 分，先發火",
+        "start": 790,
+        "end": 791
+      },
+      {
+        "number": "1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "rbert Jones 為 6 投 1 中、2 分，先發火力未能與",
+        "start": 794,
+        "end": 795
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "t Jones 為 6 投 1 中、2 分，先發火力未能與籃網抗衡",
+        "start": 798,
+        "end": 799
+      },
+      {
+        "number": "59",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網替補得分 59 分，鵜鶘也有 57 分，差",
+        "start": 831,
+        "end": 833
+      },
+      {
+        "number": "57",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網替補得分 59 分，鵜鶘也有 57 分，差距僅 2 分，並非這",
+        "start": 841,
+        "end": 843
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "9 分，鵜鶘也有 57 分，差距僅 2 分，並非這場大比分結果的主",
+        "start": 850,
+        "end": 851
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "與 Noah Clowney 各得 16 分，投籃分別為 8 投 6",
+        "start": 901,
+        "end": 903
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ney 各得 16 分，投籃分別為 8 投 6 中、7 投 5 中",
+        "start": 912,
+        "end": 913
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "各得 16 分，投籃分別為 8 投 6 中、7 投 5 中。",
+        "start": 916,
+        "end": 917
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "6 分，投籃分別為 8 投 6 中、7 投 5 中。",
+        "start": 920,
+        "end": 921
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投籃分別為 8 投 6 中、7 投 5 中。",
+        "start": 924,
+        "end": 925
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘快攻得分以 17 比 14 領先，同樣不足以",
+        "start": 936,
+        "end": 938
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘快攻得分以 17 比 14 領先，同樣不足以抵銷投射與",
+        "start": 941,
+        "end": 943
+      },
+      {
+        "number": "34",
+        "status": "found",
+        "reason": "",
+        "context": "籃網的 34 分勝差，核心在於投籃命中率",
+        "start": 974,
+        "end": 976
+      },
+      {
+        "number": "12.8",
+        "status": "found",
+        "reason": "",
+        "context": "4 分勝差，核心在於投籃命中率高出 12.8 個百分點，以及籃板多出 1",
+        "start": 993,
+        "end": 997
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "12.8 個百分點，以及籃板多出 14 個。",
+        "start": 1010,
+        "end": 1012
+      }
+    ]
+  },
+  "usage": {
+    "input": 3937,
+    "output": 874
+  },
+  "draft": null,
+  "cost_usd": 0.016614
+}

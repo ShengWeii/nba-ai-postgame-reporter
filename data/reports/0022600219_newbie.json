@@ -1,0 +1,262 @@
+{
+  "game_id": "0022600219",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:36:16+00:00",
+  "text": "# 塞爾提克末節翻盤，98 比 93 擊敗曾領先 22 分的暴龍\n\n## 賽事總結\n\n這場比賽提醒新球迷：領先再多，也得把比賽打完。暴龍最多曾領先 22 分，但塞爾提克持續追趕，最後以 98 比 93 帶走勝利。\n\n暴龍開局很順，第1節拿下 38 分；不過到了第4節，暴龍只得到 13 分。從數據來看，暴龍前後段的得分落差，是理解這場逆轉的重要線索。\n\n## 勝負關鍵\n\n1. **末節得分決定結果**  \n   塞爾提克第4節拿到 23 分，暴龍只有 13 分，塞爾提克單節贏了 10 分。前面慢慢縮小差距，最後再靠這節完成超車，是整場最清楚的勝負轉折。\n\n2. **罰球把握度更好**  \n   罰球（球員在罰球線上、不受防守出手的得分機會）方面，塞爾提克命中率為 85.7%，暴龍為 72.2%。在比分接近的比賽，能不能穩穩收下這些機會，特別重要。\n\n3. **整體投籃效率勝過外線優勢**  \n   塞爾提克投籃命中率為 41.1%，暴龍為 37.6%。暴龍雖然投進更多三分球（在三分線外投進可得 3 分），整體出手的把握度仍不如塞爾提克，沒能將外線優勢換成勝利。\n\n## 關鍵球員\n\n塞爾提克的 Jayson Tatum 拿下 24 分，另有 8 次助攻（傳球直接幫助隊友得分）。他的投籃為 21 投 6 中，出手並不順，但仍透過得分與傳球提供支援。\n\nDerrick White 替塞爾提克貢獻 19 分、4 次阻攻（合法擋下對手的投籃）。他不只在進攻端有產出，也在防守端留下明確貢獻。\n\n暴龍以 Ja'Kobe Walter 的 17 分最多，其中三分球 10 投 5 中。他是暴龍外線的重要來源，可惜個人的投射表現未能替球隊守住勝果。\n\n## 數據亮點\n\n塞爾提克的 Neemias Queta 拿下 11 分、13 個籃板（搶下未投進的球），達成雙十（有 2 項主要數據達到雙位數）。除了主要得分手，他也提供了重要支援。\n\n暴龍替補（非先發、從板凳上場的球員）拿到 42 分，塞爾提克替補則有 30 分。暴龍並非缺乏板凳火力，但這項優勢仍不足以抵銷末節的得分低潮。\n\n## 結語\n\n塞爾提克這場贏在持續追分，以及最後階段更好的得分表現；暴龍則沒能延續開局的火力。對剛看球的朋友來說，這場最值得記住的是：單項數據占優不等於贏球，把優勢維持到終場才算數。",
+  "check": {
+    "total": 30,
+    "confirmed": 28,
+    "found": 2,
+    "review": 0,
+    "items": [
+      {
+        "number": "98",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 塞爾提克末節翻盤，98 比 93 擊敗曾領先 22",
+        "start": 11,
+        "end": 13
+      },
+      {
+        "number": "93",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 塞爾提克末節翻盤，98 比 93 擊敗曾領先 22 分的暴龍",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "節翻盤，98 比 93 擊敗曾領先 22 分的暴龍",
+        "start": 25,
+        "end": 27
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "暴龍最多曾領先 22 分，但塞爾提克持續追趕，最",
+        "start": 74,
+        "end": 76
+      },
+      {
+        "number": "98",
+        "status": "confirmed",
+        "reason": "",
+        "context": "2 分，但塞爾提克持續追趕，最後以 98 比 93 帶走勝利。",
+        "start": 93,
+        "end": 95
+      },
+      {
+        "number": "93",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克持續追趕，最後以 98 比 93 帶走勝利。",
+        "start": 98,
+        "end": 100
+      },
+      {
+        "number": "38",
+        "status": "confirmed",
+        "reason": "",
+        "context": "暴龍開局很順，第1節拿下 38 分；",
+        "start": 121,
+        "end": 123
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "不過到了第4節，暴龍只得到 13 分。",
+        "start": 140,
+        "end": 142
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克第4節拿到 23 分，暴龍只有 13 分，塞",
+        "start": 217,
+        "end": 219
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "提克第4節拿到 23 分，暴龍只有 13 分，塞爾提克單節贏了 10",
+        "start": 227,
+        "end": 229
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "龍只有 13 分，塞爾提克單節贏了 10 分。",
+        "start": 241,
+        "end": 243
+      },
+      {
+        "number": "85.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "的得分機會）方面，塞爾提克命中率為 85.7%，暴龍為 72.2%。",
+        "start": 335,
+        "end": 339
+      },
+      {
+        "number": "72.2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "爾提克命中率為 85.7%，暴龍為 72.2%。",
+        "start": 345,
+        "end": 349
+      },
+      {
+        "number": "41.1",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克投籃命中率為 41.1%，暴龍為 37.6%。",
+        "start": 415,
+        "end": 419
+      },
+      {
+        "number": "37.6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "克投籃命中率為 41.1%，暴龍為 37.6%。",
+        "start": 425,
+        "end": 429
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投進更多三分球（在三分線外投進可得 3 分），整體出手的把握度仍不",
+        "start": 453,
+        "end": 454
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "的 Jayson Tatum 拿下 24 分，另有 8 次助攻（傳球",
+        "start": 519,
+        "end": 521
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Tatum 拿下 24 分，另有 8 次助攻（傳球直接幫助隊友得",
+        "start": 527,
+        "end": 528
+      },
+      {
+        "number": "21",
+        "status": "found",
+        "reason": "",
+        "context": "他的投籃為 21 投 6 中，出手並不順，但",
+        "start": 551,
+        "end": 553
+      },
+      {
+        "number": "6",
+        "status": "found",
+        "reason": "",
+        "context": "他的投籃為 21 投 6 中，出手並不順，但仍透過得",
+        "start": 556,
+        "end": 557
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ick White 替塞爾提克貢獻 19 分、4 次阻攻（合法擋下對",
+        "start": 604,
+        "end": 606
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "hite 替塞爾提克貢獻 19 分、4 次阻攻（合法擋下對手的投籃",
+        "start": 609,
+        "end": 610
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Ja'Kobe Walter 的 17 分最多，其中三分球 10",
+        "start": 672,
+        "end": 674
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "er 的 17 分最多，其中三分球 10 投 5 中。",
+        "start": 685,
+        "end": 687
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "17 分最多，其中三分球 10 投 5 中。",
+        "start": 690,
+        "end": 691
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Neemias Queta 拿下 11 分、13 個籃板（搶下未投",
+        "start": 759,
+        "end": 761
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ias Queta 拿下 11 分、13 個籃板（搶下未投進的球），",
+        "start": 764,
+        "end": 766
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "板（搶下未投進的球），達成雙十（有 2 項主要數據達到雙位數）。",
+        "start": 787,
+        "end": 788
+      },
+      {
+        "number": "42",
+        "status": "confirmed",
+        "reason": "",
+        "context": "補（非先發、從板凳上場的球員）拿到 42 分，塞爾提克替補則有 30",
+        "start": 842,
+        "end": 844
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）拿到 42 分，塞爾提克替補則有 30 分。",
+        "start": 856,
+        "end": 858
+      }
+    ]
+  },
+  "usage": {
+    "input": 3547,
+    "output": 893
+  },
+  "draft": null,
+  "cost_usd": 0.016024
+}

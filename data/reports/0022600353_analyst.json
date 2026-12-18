@@ -1,0 +1,622 @@
+{
+  "game_id": "0022600353",
+  "style": "analyst",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:38:43+00:00",
+  "text": "# Wembanyama 攻下 46 分，馬刺填平 24 分落後、延長賽逆轉快艇\n\n## 賽事總結\n聖安東尼奧馬刺以 111 比 106 擊敗洛杉磯快艇。快艇首節以 36 比 15 領先，全場最多領先 24 分；馬刺半場仍以 44 比 62 落後，卻在第 3 節打出 26 比 15、第 4 節打出 27 比 20，將比分追成 97 比 97，再於延長賽以 14 比 9 收下勝利。\n\n## 勝負關鍵\n1. **失誤與快攻改變得分結構。**馬刺有 16 次抄截，快艇為 10 次；快艇發生 19 次失誤，馬刺為 15 次。馬刺失誤轉換得分以 23 比 17 領先，快攻得分更以 23 比 8、多出 15 分，是比投籃命中率更突出的勝負差異。\n2. **禁區與補進機會提供支撐。**馬刺禁區得分以 48 比 40 領先，進攻籃板為 9 比 6，二次進攻得分則是 8 比 2。相較於總籃板僅以 46 比 43 領先，馬刺在進攻籃板後的得分優勢更值得注意。\n3. **快艇後段火力未能守住優勢。**快艇第 3 節僅得 15 分，第 4 節得到 20 分，馬刺對應為 26 分與 27 分。延長賽馬刺再以 14 比 9 占優，快艇開局建立的優勢最終未能轉化為勝利。\n\n## 關鍵球員\nVictor Wembanyama 以 18/35 投籃攻下 46 分、15 籃板、8 助攻，另有 3 抄截、3 阻攻，且僅 2 次失誤，是馬刺最全面的支點。Ja'Kobi Gillespie 替補繳出 17 分、5 抄截，三分球 5/7，支撐馬刺替補得分以 30 比 26 領先。\n\n快艇的 Darius Garland 得到 28 分、7 助攻，但也有 8 次失誤；Brandon Ingram 貢獻 22 分、6 籃板、6 助攻。相較之下，Wembanyama 在高得分之外，仍兼顧傳導與球權控制。\n\n## 數據亮點\n快艇投籃命中率為 47.7%，高於馬刺的 45.6%，兩隊也同樣命中 12 顆三分球，顯示馬刺並非靠整體投射效率取勝。罰球方面，馬刺為 17/28、快艇為 12/20；馬刺雖僅有 60.7% 命中率，仍比快艇的 60.0% 更有效地將罰球機會轉為得分。\n\n## 結語\n這場逆轉的重點不只是 Wembanyama 的 46 分。馬刺以快攻多出 15 分、禁區多出 8 分及二次進攻多出 6 分，抵銷投籃命中率劣勢；快艇則在 19 次失誤與後段得分下滑之下，未能守住最多 24 分的領先。",
+  "check": {
+    "total": 75,
+    "confirmed": 74,
+    "found": 1,
+    "review": 0,
+    "items": [
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# Wembanyama 攻下 46 分，馬刺填平 24 分落後",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "number": "24",
+        "status": "found",
+        "reason": "",
+        "context": "yama 攻下 46 分，馬刺填平 24 分落後、延長賽逆轉快艇",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "聖安東尼奧馬刺以 111 比 106 擊敗洛杉磯快艇",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "number": "106",
+        "status": "confirmed",
+        "reason": "",
+        "context": "聖安東尼奧馬刺以 111 比 106 擊敗洛杉磯快艇。",
+        "start": 65,
+        "end": 68
+      },
+      {
+        "number": "36",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇首節以 36 比 15 領先，全場最多領",
+        "start": 83,
+        "end": 85
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇首節以 36 比 15 領先，全場最多領先 24",
+        "start": 88,
+        "end": 90
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "36 比 15 領先，全場最多領先 24 分；",
+        "start": 101,
+        "end": 103
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺半場仍以 44 比 62 落後，卻在第 3",
+        "start": 113,
+        "end": 115
+      },
+      {
+        "number": "62",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺半場仍以 44 比 62 落後，卻在第 3 節打出",
+        "start": 118,
+        "end": 120
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 62 落後，卻在第 3 節打出 26 比 15、第 4 節打出",
+        "start": 134,
+        "end": 136
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "落後，卻在第 3 節打出 26 比 15、第 4 節打出 27 比",
+        "start": 139,
+        "end": 141
+      },
+      {
+        "number": "27",
+        "status": "confirmed",
+        "reason": "",
+        "context": "出 26 比 15、第 4 節打出 27 比 20，將比分追成 97",
+        "start": 150,
+        "end": 152
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 15、第 4 節打出 27 比 20，將比分追成 97 比 97",
+        "start": 155,
+        "end": 157
+      },
+      {
+        "number": "97",
+        "status": "confirmed",
+        "reason": "",
+        "context": "節打出 27 比 20，將比分追成 97 比 97，再於延長賽以 1",
+        "start": 164,
+        "end": 166
+      },
+      {
+        "number": "97",
+        "status": "confirmed",
+        "reason": "",
+        "context": "7 比 20，將比分追成 97 比 97，再於延長賽以 14 比 9",
+        "start": 169,
+        "end": 171
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "追成 97 比 97，再於延長賽以 14 比 9 收下勝利。",
+        "start": 179,
+        "end": 181
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 97，再於延長賽以 14 比 9 收下勝利。",
+        "start": 184,
+        "end": 185
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺有 16 次抄截，快艇為 10 次；",
+        "start": 224,
+        "end": 226
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺有 16 次抄截，快艇為 10 次；",
+        "start": 235,
+        "end": 237
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇發生 19 次失誤，馬刺為 15 次。",
+        "start": 245,
+        "end": 247
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇發生 19 次失誤，馬刺為 15 次。",
+        "start": 256,
+        "end": 258
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺失誤轉換得分以 23 比 17 領先，快攻得分更",
+        "start": 271,
+        "end": 273
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺失誤轉換得分以 23 比 17 領先，快攻得分更以 23",
+        "start": 276,
+        "end": 278
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "23 比 17 領先，快攻得分更以 23 比 8、多出 15 分，是",
+        "start": 289,
+        "end": 291
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "17 領先，快攻得分更以 23 比 8、多出 15 分，是比投籃命",
+        "start": 294,
+        "end": 295
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，快攻得分更以 23 比 8、多出 15 分，是比投籃命中率更突出的",
+        "start": 299,
+        "end": 301
+      },
+      {
+        "number": "48",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺禁區得分以 48 比 40 領先，進攻籃板為",
+        "start": 348,
+        "end": 350
+      },
+      {
+        "number": "40",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺禁區得分以 48 比 40 領先，進攻籃板為 9 比",
+        "start": 353,
+        "end": 355
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "48 比 40 領先，進攻籃板為 9 比 6，二次進攻得分則是",
+        "start": 365,
+        "end": 366
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 40 領先，進攻籃板為 9 比 6，二次進攻得分則是 8 比",
+        "start": 369,
+        "end": 370
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "板為 9 比 6，二次進攻得分則是 8 比 2。",
+        "start": 380,
+        "end": 381
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比 6，二次進攻得分則是 8 比 2。",
+        "start": 384,
+        "end": 385
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "相較於總籃板僅以 46 比 43 領先，馬刺在進攻",
+        "start": 395,
+        "end": 397
+      },
+      {
+        "number": "43",
+        "status": "confirmed",
+        "reason": "",
+        "context": "相較於總籃板僅以 46 比 43 領先，馬刺在進攻籃板後的得",
+        "start": 400,
+        "end": 402
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇第 3 節僅得 15 分，第 4 節得到 20",
+        "start": 456,
+        "end": 458
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "節僅得 15 分，第 4 節得到 20 分，馬刺對應為 26 分與",
+        "start": 469,
+        "end": 471
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "4 節得到 20 分，馬刺對應為 26 分與 27 分。",
+        "start": 480,
+        "end": 482
+      },
+      {
+        "number": "27",
+        "status": "confirmed",
+        "reason": "",
+        "context": "20 分，馬刺對應為 26 分與 27 分。",
+        "start": 486,
+        "end": 488
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "延長賽馬刺再以 14 比 9 占優，快艇開局建立",
+        "start": 499,
+        "end": 501
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "延長賽馬刺再以 14 比 9 占優，快艇開局建立的優勢最",
+        "start": 504,
+        "end": 505
+      },
+      {
+        "number": "18",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ctor Wembanyama 以 18/35 投籃攻下 46 分、",
+        "start": 558,
+        "end": 560
+      },
+      {
+        "number": "35",
+        "status": "confirmed",
+        "reason": "",
+        "context": "r Wembanyama 以 18/35 投籃攻下 46 分、15",
+        "start": 561,
+        "end": 563
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "yama 以 18/35 投籃攻下 46 分、15 籃板、8 助攻，",
+        "start": 569,
+        "end": 571
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "以 18/35 投籃攻下 46 分、15 籃板、8 助攻，另有 3",
+        "start": 574,
+        "end": 576
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "5 投籃攻下 46 分、15 籃板、8 助攻，另有 3 抄截、3",
+        "start": 580,
+        "end": 581
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "6 分、15 籃板、8 助攻，另有 3 抄截、3 阻攻，且僅 2",
+        "start": 588,
+        "end": 589
+      },
+      {
+        "number": "3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "5 籃板、8 助攻，另有 3 抄截、3 阻攻，且僅 2 次失誤，是",
+        "start": 593,
+        "end": 594
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "攻，另有 3 抄截、3 阻攻，且僅 2 次失誤，是馬刺最全面的支點",
+        "start": 601,
+        "end": 602
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "bi Gillespie 替補繳出 17 分、5 抄截，三分球 5/",
+        "start": 640,
+        "end": 642
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "llespie 替補繳出 17 分、5 抄截，三分球 5/7，支撐",
+        "start": 645,
+        "end": 646
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "補繳出 17 分、5 抄截，三分球 5/7，支撐馬刺替補得分以 3",
+        "start": 654,
+        "end": 655
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "出 17 分、5 抄截，三分球 5/7，支撐馬刺替補得分以 30",
+        "start": 656,
+        "end": 657
+      },
+      {
+        "number": "30",
+        "status": "confirmed",
+        "reason": "",
+        "context": "三分球 5/7，支撐馬刺替補得分以 30 比 26 領先。",
+        "start": 668,
+        "end": 670
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "/7，支撐馬刺替補得分以 30 比 26 領先。",
+        "start": 673,
+        "end": 675
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Darius Garland 得到 28 分、7 助攻，但也有 8",
+        "start": 703,
+        "end": 705
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "s Garland 得到 28 分、7 助攻，但也有 8 次失誤；",
+        "start": 708,
+        "end": 709
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "得到 28 分、7 助攻，但也有 8 次失誤；",
+        "start": 717,
+        "end": 718
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Brandon Ingram 貢獻 22 分、6 籃板、6 助攻。",
+        "start": 741,
+        "end": 743
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "on Ingram 貢獻 22 分、6 籃板、6 助攻。",
+        "start": 746,
+        "end": 747
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "gram 貢獻 22 分、6 籃板、6 助攻。",
+        "start": 751,
+        "end": 752
+      },
+      {
+        "number": "47.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇投籃命中率為 47.7%，高於馬刺的 45.6%，",
+        "start": 809,
+        "end": 813
+      },
+      {
+        "number": "45.6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃命中率為 47.7%，高於馬刺的 45.6%，兩隊也同樣命中 12 顆",
+        "start": 821,
+        "end": 825
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺的 45.6%，兩隊也同樣命中 12 顆三分球，顯示馬刺並非靠整",
+        "start": 835,
+        "end": 837
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "罰球方面，馬刺為 17/28、快艇為 12/20；",
+        "start": 868,
+        "end": 870
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "罰球方面，馬刺為 17/28、快艇為 12/20；",
+        "start": 871,
+        "end": 873
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "球方面，馬刺為 17/28、快艇為 12/20；",
+        "start": 878,
+        "end": 880
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，馬刺為 17/28、快艇為 12/20；",
+        "start": 881,
+        "end": 883
+      },
+      {
+        "number": "60.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺雖僅有 60.7% 命中率，仍比快艇的 60",
+        "start": 890,
+        "end": 894
+      },
+      {
+        "number": "60.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "有 60.7% 命中率，仍比快艇的 60.0% 更有效地將罰球機會轉為得",
+        "start": 906,
+        "end": 910
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "點不只是 Wembanyama 的 46 分。",
+        "start": 958,
+        "end": 960
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺以快攻多出 15 分、禁區多出 8 分及二次",
+        "start": 971,
+        "end": 973
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺以快攻多出 15 分、禁區多出 8 分及二次進攻多出 6 分，",
+        "start": 981,
+        "end": 982
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分、禁區多出 8 分及二次進攻多出 6 分，抵銷投籃命中率劣勢；",
+        "start": 992,
+        "end": 993
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇則在 19 次失誤與後段得分下滑之下，",
+        "start": 1011,
+        "end": 1013
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "誤與後段得分下滑之下，未能守住最多 24 分的領先。",
+        "start": 1034,
+        "end": 1036
+      }
+    ]
+  },
+  "usage": {
+    "input": 3643,
+    "output": 862
+  },
+  "draft": null,
+  "cost_usd": 0.015906
+}

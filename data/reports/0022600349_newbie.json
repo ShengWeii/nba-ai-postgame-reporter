@@ -1,0 +1,222 @@
+{
+  "game_id": "0022600349",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:40:04+00:00",
+  "text": "# 塞爾提克第3節轟下44分，靠外線與替補火力逆轉籃網\n\n## 賽事總結\n\n波士頓塞爾提克以115比105擊敗布魯克林籃網。這場比賽的重點，不是塞爾提克從頭壓制對手，而是他們在落後時，用強大的單節火力翻轉局面。\n\n籃網上半場打完領先8分，但塞爾提克在第3節結束時，已經反過來領先14分。籃網末節雖然得分較多，仍沒能追回勝利。\n\n## 勝負關鍵\n\n1. **第3節直接改變比賽方向**  \n   塞爾提克這節拿到44分，籃網只有22分。從數據來看，這段攻勢是全場最重要的轉折，讓籃網上半場建立的優勢不但消失，還得改成追分。\n\n2. **外線出手一樣多，命中表現不同**  \n   三分球（在三分線外出手，投進可得3分）是塞爾提克的重要武器。塞爾提克與籃網各出手46次，但塞爾提克命中率達45.7%，比籃網高6.6個百分點；相同出手機會下，塞爾提克換到更多得分。\n\n3. **替補提供更充足的支援**  \n   替補得分（非先發球員拿到的分數）方面，塞爾提克得到39分，籃網是28分。這讓塞爾提克不必只靠主要得分手，也有其他球員幫忙延續進攻。\n\n## 關鍵球員\n\nJayson Tatum是塞爾提克的進攻核心，拿下36分、11次助攻（傳球直接幫助隊友投進）。他的貢獻不只有自己得分，也包含替隊友創造得分成果。\n\nSam Hauser則是替補火力的代表，貢獻16分，三分球6投4中。他的外線表現，讓塞爾提克的進攻多了可靠選項。\n\n籃網方面，Julius Randle攻下26分，投籃12投8中，是球隊最主要的得分來源。不過，Randle也發生6次失誤（球隊在未完成得分前失去球權），亮眼得分之外，球權掌握仍有改善空間。\n\n## 數據亮點\n\n籃網以40比35在籃板（投籃未進後搶回球的紀錄）占優，代表他們並非每個面向都落後；只是搶球優勢，沒有轉化成最後的勝利。\n\n失誤轉換得分（利用對手失誤後取得的分數）方面，塞爾提克拿到24分，籃網拿到20分。塞爾提克在這項得分來源也占上風，成為外線之外的補充。\n\n## 結語\n\n這場比賽很適合新球迷理解：前半場領先，不代表勝負已定。塞爾提克靠著關鍵單節爆發、外線效率與替補支援完成逆轉；籃網則即使有Randle的得分和全隊籃板優勢，仍抵不過第3節失去的主動權。",
+  "check": {
+    "total": 25,
+    "confirmed": 23,
+    "found": 2,
+    "review": 0,
+    "items": [
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 塞爾提克第3節轟下44分，靠外線與替補火力逆轉籃網",
+        "start": 11,
+        "end": 13
+      },
+      {
+        "number": "115",
+        "status": "confirmed",
+        "reason": "",
+        "context": "波士頓塞爾提克以115比105擊敗布魯克林籃網。",
+        "start": 46,
+        "end": 49
+      },
+      {
+        "number": "105",
+        "status": "confirmed",
+        "reason": "",
+        "context": "波士頓塞爾提克以115比105擊敗布魯克林籃網。",
+        "start": 50,
+        "end": 53
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網上半場打完領先8分，但塞爾提克在第3節結束時",
+        "start": 116,
+        "end": 117
+      },
+      {
+        "number": "14",
+        "status": "found",
+        "reason": "",
+        "context": "爾提克在第3節結束時，已經反過來領先14分。",
+        "start": 139,
+        "end": 141
+      },
+      {
+        "number": "44",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克這節拿到44分，籃網只有22分。",
+        "start": 205,
+        "end": 207
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克這節拿到44分，籃網只有22分。",
+        "start": 213,
+        "end": 215
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "塞爾提克與籃網各出手46次，但塞爾提克命中率達45.",
+        "start": 329,
+        "end": 331
+      },
+      {
+        "number": "45.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網各出手46次，但塞爾提克命中率達45.7%，比籃網高6.6個百分點；",
+        "start": 342,
+        "end": 346
+      },
+      {
+        "number": "6.6",
+        "status": "found",
+        "reason": "",
+        "context": "塞爾提克命中率達45.7%，比籃網高6.6個百分點；",
+        "start": 352,
+        "end": 355
+      },
+      {
+        "number": "39",
+        "status": "confirmed",
+        "reason": "",
+        "context": "發球員拿到的分數）方面，塞爾提克得到39分，籃網是28分。",
+        "start": 429,
+        "end": 431
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "數）方面，塞爾提克得到39分，籃網是28分。",
+        "start": 436,
+        "end": 438
+      },
+      {
+        "number": "36",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Tatum是塞爾提克的進攻核心，拿下36分、11次助攻（傳球直接幫助",
+        "start": 505,
+        "end": 507
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "m是塞爾提克的進攻核心，拿下36分、11次助攻（傳球直接幫助隊友投進",
+        "start": 509,
+        "end": 511
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Hauser則是替補火力的代表，貢獻16分，三分球6投4中。",
+        "start": 576,
+        "end": 578
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "是替補火力的代表，貢獻16分，三分球6投4中。",
+        "start": 583,
+        "end": 584
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "補火力的代表，貢獻16分，三分球6投4中。",
+        "start": 585,
+        "end": 586
+      },
+      {
+        "number": "26",
+        "status": "confirmed",
+        "reason": "",
+        "context": "方面，Julius Randle攻下26分，投籃12投8中，是球隊最",
+        "start": 632,
+        "end": 634
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "ius Randle攻下26分，投籃12投8中，是球隊最主要的得分來",
+        "start": 638,
+        "end": 640
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Randle攻下26分，投籃12投8中，是球隊最主要的得分來源。",
+        "start": 641,
+        "end": 642
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "不過，Randle也發生6次失誤（球隊在未完成得分前失",
+        "start": 668,
+        "end": 669
+      },
+      {
+        "number": "40",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網以40比35在籃板（投籃未進後搶回",
+        "start": 720,
+        "end": 722
+      },
+      {
+        "number": "35",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網以40比35在籃板（投籃未進後搶回球的紀",
+        "start": 723,
+        "end": 725
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "失誤後取得的分數）方面，塞爾提克拿到24分，籃網拿到20分。",
+        "start": 807,
+        "end": 809
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）方面，塞爾提克拿到24分，籃網拿到20分。",
+        "start": 815,
+        "end": 817
+      }
+    ]
+  },
+  "usage": {
+    "input": 3824,
+    "output": 889
+  },
+  "draft": null,
+  "cost_usd": 0.016538
+}

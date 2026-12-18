@@ -1,0 +1,480 @@
+{
+  "game_id": "0022600223",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:35:18+00:00",
+  "text": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘\n\n## 賽事總結\n\n這場比賽，籃網不是只靠某位球員撐場，而是全隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了 34 分。\n\n籃網在第1節就取得 14 分優勢，半場結束時領先 17 分。鵜鶘第2節雖然拿到 41 分，卻沒能縮小差距；進入下半場後，籃網繼續拉開比分，沒有讓追分變成真正的威脅。\n\n## 勝負關鍵\n\n1. **外線不只投得進，命中數也夠多。**  \n   三分球（在三分線外出手、命中可得 3 分）是籃網的重要武器。籃網投進 20 球，鵜鶘投進 12 球。這讓籃網不必只靠靠近籃框的進攻，也能持續累積得分。\n\n2. **整體投籃效率有明顯差距。**  \n   投籃命中率（投進球數占出手次數的比例）方面，籃網是 57.0%，鵜鶘是 44.2%。從數據來看，籃網更能把出手機會變成分數，這是比分不斷擴大的重要基礎。\n\n3. **籃板掌握得更好。**  \n   籃板（投籃沒進後搶下的球）方面，籃網拿到 42 個，鵜鶘只有 28 個。搶下籃板能幫助球隊結束對手進攻，或留下自己的進攻機會，籃網在這個環節同樣占優勢。\n\n## 關鍵球員\n\nMichael Porter Jr. 替籃網拿到 22 分，Egor Dëmin 也拿到 22 分。Dëmin 的三分球 6 投 4 中，外線把握度很突出；籃網有不同球員能提供火力，不必把得分重擔集中在同個人身上。\n\nDanny Wolf 則用不同方式幫忙。他拿下 10 分、11 籃板，完成雙十（有 2 項數據達到至少 10）。他的貢獻不只在得分，也反映在籃網占優勢的籃板表現上。\n\n鵜鶘以 Zion Williamson 的 29 分最突出，他的罰球（站上罰球線、在沒有防守者干擾下出手）14 罰 12 中，是球隊重要的得分來源，但仍不足以抵銷全隊的效率落差。\n\n## 數據亮點\n\n替補得分（非先發球員拿到的分數）其實相當接近：籃網 59 分、鵜鶘 57 分。這提醒我們，不能把大比分結果直接解讀成鵜鶘替補沒有貢獻，真正更鮮明的差別仍是整體投籃與籃板。\n\n## 結語\n\n這場球可以用很白話的方式理解：籃網投得更準，也更能掌握沒投進之後的球。鵜鶘有 Williamson 的得分支撐，替補也有產出，但從全場數據來看，籃網在主要環節的優勢更完整。",
+  "check": {
+    "total": 28,
+    "confirmed": 24,
+    "found": 3,
+    "review": 1,
+    "items": [
+      {
+        "number": "145",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "number": "145",
+        "status": "confirmed",
+        "reason": "",
+        "context": "撐場，而是全隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了",
+        "start": 70,
+        "end": 73
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了 34 分。",
+        "start": 76,
+        "end": 79
+      },
+      {
+        "number": "34",
+        "status": "confirmed",
+        "reason": "",
+        "context": "145 比 111 擊敗鵜鶘，贏了 34 分。",
+        "start": 88,
+        "end": 90
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網在第1節就取得 14 分優勢，半場結束時領先 1",
+        "start": 105,
+        "end": 107
+      },
+      {
+        "number": "17",
+        "status": "found",
+        "reason": "",
+        "context": "取得 14 分優勢，半場結束時領先 17 分。",
+        "start": 120,
+        "end": 122
+      },
+      {
+        "number": "41",
+        "status": "confirmed",
+        "reason": "",
+        "context": "鵜鶘第2節雖然拿到 41 分，卻沒能縮小差距；",
+        "start": 135,
+        "end": 137
+      },
+      {
+        "number": "3",
+        "status": "found",
+        "reason": "",
+        "context": "三分球（在三分線外出手、命中可得 3 分）是籃網的重要武器。",
+        "start": 233,
+        "end": 234
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網投進 20 球，鵜鶘投進 12 球。",
+        "start": 251,
+        "end": 253
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃網投進 20 球，鵜鶘投進 12 球。",
+        "start": 261,
+        "end": 263
+      },
+      {
+        "number": "57.0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "球數占出手次數的比例）方面，籃網是 57.0%，鵜鶘是 44.2%。",
+        "start": 344,
+        "end": 348
+      },
+      {
+        "number": "44.2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）方面，籃網是 57.0%，鵜鶘是 44.2%。",
+        "start": 354,
+        "end": 358
+      },
+      {
+        "number": "42",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投籃沒進後搶下的球）方面，籃網拿到 42 個，鵜鶘只有 28 個。",
+        "start": 438,
+        "end": 440
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "方面，籃網拿到 42 個，鵜鶘只有 28 個。",
+        "start": 448,
+        "end": 450
+      },
+      {
+        "number": "22",
+        "status": "review",
+        "reason": "數據中找不到這個數字（捏造，或 AI 自行換算）",
+        "context": "Porter Jr. 替籃網拿到 22 分，Egor Dëmin",
+        "start": 529,
+        "end": 531
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分，Egor Dëmin 也拿到 22 分。",
+        "start": 549,
+        "end": 551
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Dëmin 的三分球 6 投 4 中，外線把握度很突",
+        "start": 565,
+        "end": 566
+      },
+      {
+        "number": "4",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Dëmin 的三分球 6 投 4 中，外線把握度很突出；",
+        "start": 569,
+        "end": 570
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "他拿下 10 分、11 籃板，完成雙十（",
+        "start": 637,
+        "end": 639
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "他拿下 10 分、11 籃板，完成雙十（有 2 項",
+        "start": 642,
+        "end": 644
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "10 分、11 籃板，完成雙十（有 2 項數據達到至少 10）。",
+        "start": 655,
+        "end": 656
+      },
+      {
+        "number": "10",
+        "status": "found",
+        "reason": "",
+        "context": "，完成雙十（有 2 項數據達到至少 10）。",
+        "start": 665,
+        "end": 667
+      },
+      {
+        "number": "29",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Zion Williamson 的 29 分最突出，他的罰球（站上罰",
+        "start": 719,
+        "end": 721
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "站上罰球線、在沒有防守者干擾下出手）14 罰 12 中，是球隊重要的",
+        "start": 750,
+        "end": 752
+      },
+      {
+        "number": "12",
+        "status": "confirmed",
+        "reason": "",
+        "context": "、在沒有防守者干擾下出手）14 罰 12 中，是球隊重要的得分來源，",
+        "start": 755,
+        "end": 757
+      },
+      {
+        "number": "59",
+        "status": "confirmed",
+        "reason": "",
+        "context": "球員拿到的分數）其實相當接近：籃網 59 分、鵜鶘 57 分。",
+        "start": 823,
+        "end": 825
+      },
+      {
+        "number": "57",
+        "status": "confirmed",
+        "reason": "",
+        "context": "其實相當接近：籃網 59 分、鵜鶘 57 分。",
+        "start": 831,
+        "end": 833
+      }
+    ]
+  },
+  "usage": {
+    "input": 8958,
+    "output": 1777
+  },
+  "draft": {
+    "text": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘\n\n## 賽事總結\n\n這場比賽，籃網不是只靠某位球員撐場，而是全隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了 34 分。\n\n籃網在第1節就取得 14 分優勢，半場結束時領先 17 分。鵜鶘第2節雖然拿到 41 分，卻沒能縮小差距；進入下半場後，籃網繼續拉開比分，沒有讓追分變成真正的威脅。\n\n## 勝負關鍵\n\n1. **外線不只投得進，命中數也夠多。**  \n   三分球（在三分線外出手、命中可得 3 分）是籃網的重要武器。籃網投進 20 球，鵜鶘投進 12 球。這讓籃網不必只靠靠近籃框的進攻，也能持續累積得分。\n\n2. **整體投籃效率有明顯差距。**  \n   投籃命中率（投進球數占出手次數的比例）方面，籃網是 57.0%，鵜鶘是 44.2%。從數據來看，籃網更能把出手機會變成分數，這是比分不斷擴大的重要基礎。\n\n3. **籃板掌握得更好。**  \n   籃板（投籃沒進後搶下的球）方面，籃網拿到 42 個，鵜鶘只有 28 個。搶下籃板能幫助球隊結束對手進攻，或留下自己的進攻機會，籃網在這個環節同樣占優勢。\n\n## 關鍵球員\n\nMichael Porter Jr. 與 Egor Dëmin 都替籃網拿到 22 分。Dëmin 的三分球 6 投 4 中，外線把握度很突出；籃網有不同球員能提供火力，不必把得分重擔集中在同個人身上。\n\nDanny Wolf 則用不同方式幫忙。他拿下 10 分、11 籃板，完成雙十（有 2 項數據達到至少 10）。他的貢獻不只在得分，也反映在籃網占優勢的籃板表現上。\n\n鵜鶘以 Zion Williamson 的 29 分最突出，他的罰球（站上罰球線、每次命中得 1 分）14 罰 12 中，是球隊重要的得分來源，但仍不足以抵銷全隊的效率落差。\n\n## 數據亮點\n\n替補得分（非先發球員拿到的分數）其實相當接近：籃網 59 分、鵜鶘 57 分。這提醒我們，不能把大比分結果直接解讀成鵜鶘替補沒有貢獻，真正更鮮明的差別仍是整體投籃與籃板。\n\n## 結語\n\n這場球可以用很白話的方式理解：籃網投得更準，也更能掌握沒投進之後的球。鵜鶘有 Williamson 的得分支撐，替補也有產出，但從全場數據來看，籃網在主要環節的優勢更完整。",
+    "check": {
+      "total": 28,
+      "confirmed": 23,
+      "found": 3,
+      "review": 2,
+      "items": [
+        {
+          "number": "145",
+          "status": "confirmed",
+          "reason": "",
+          "context": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘",
+          "start": 12,
+          "end": 15
+        },
+        {
+          "number": "111",
+          "status": "confirmed",
+          "reason": "",
+          "context": "# 籃網外線準、籃板穩，145 比 111 擊敗鵜鶘",
+          "start": 18,
+          "end": 21
+        },
+        {
+          "number": "145",
+          "status": "confirmed",
+          "reason": "",
+          "context": "撐場，而是全隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了",
+          "start": 70,
+          "end": 73
+        },
+        {
+          "number": "111",
+          "status": "confirmed",
+          "reason": "",
+          "context": "隊都有得分支援，最後以 145 比 111 擊敗鵜鶘，贏了 34 分。",
+          "start": 76,
+          "end": 79
+        },
+        {
+          "number": "34",
+          "status": "confirmed",
+          "reason": "",
+          "context": "145 比 111 擊敗鵜鶘，贏了 34 分。",
+          "start": 88,
+          "end": 90
+        },
+        {
+          "number": "14",
+          "status": "confirmed",
+          "reason": "",
+          "context": "籃網在第1節就取得 14 分優勢，半場結束時領先 1",
+          "start": 105,
+          "end": 107
+        },
+        {
+          "number": "17",
+          "status": "found",
+          "reason": "",
+          "context": "取得 14 分優勢，半場結束時領先 17 分。",
+          "start": 120,
+          "end": 122
+        },
+        {
+          "number": "41",
+          "status": "confirmed",
+          "reason": "",
+          "context": "鵜鶘第2節雖然拿到 41 分，卻沒能縮小差距；",
+          "start": 135,
+          "end": 137
+        },
+        {
+          "number": "3",
+          "status": "found",
+          "reason": "",
+          "context": "三分球（在三分線外出手、命中可得 3 分）是籃網的重要武器。",
+          "start": 233,
+          "end": 234
+        },
+        {
+          "number": "20",
+          "status": "confirmed",
+          "reason": "",
+          "context": "籃網投進 20 球，鵜鶘投進 12 球。",
+          "start": 251,
+          "end": 253
+        },
+        {
+          "number": "12",
+          "status": "confirmed",
+          "reason": "",
+          "context": "籃網投進 20 球，鵜鶘投進 12 球。",
+          "start": 261,
+          "end": 263
+        },
+        {
+          "number": "57.0",
+          "status": "confirmed",
+          "reason": "",
+          "context": "球數占出手次數的比例）方面，籃網是 57.0%，鵜鶘是 44.2%。",
+          "start": 344,
+          "end": 348
+        },
+        {
+          "number": "44.2",
+          "status": "confirmed",
+          "reason": "",
+          "context": "）方面，籃網是 57.0%，鵜鶘是 44.2%。",
+          "start": 354,
+          "end": 358
+        },
+        {
+          "number": "42",
+          "status": "confirmed",
+          "reason": "",
+          "context": "投籃沒進後搶下的球）方面，籃網拿到 42 個，鵜鶘只有 28 個。",
+          "start": 438,
+          "end": 440
+        },
+        {
+          "number": "28",
+          "status": "confirmed",
+          "reason": "",
+          "context": "方面，籃網拿到 42 個，鵜鶘只有 28 個。",
+          "start": 448,
+          "end": 450
+        },
+        {
+          "number": "22",
+          "status": "review",
+          "reason": "數據中找不到這個數字（捏造，或 AI 自行換算）",
+          "context": "Egor Dëmin 都替籃網拿到 22 分。",
+          "start": 543,
+          "end": 545
+        },
+        {
+          "number": "6",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Dëmin 的三分球 6 投 4 中，外線把握度很突",
+          "start": 559,
+          "end": 560
+        },
+        {
+          "number": "4",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Dëmin 的三分球 6 投 4 中，外線把握度很突出；",
+          "start": 563,
+          "end": 564
+        },
+        {
+          "number": "10",
+          "status": "confirmed",
+          "reason": "",
+          "context": "他拿下 10 分、11 籃板，完成雙十（",
+          "start": 631,
+          "end": 633
+        },
+        {
+          "number": "11",
+          "status": "confirmed",
+          "reason": "",
+          "context": "他拿下 10 分、11 籃板，完成雙十（有 2 項",
+          "start": 636,
+          "end": 638
+        },
+        {
+          "number": "2",
+          "status": "confirmed",
+          "reason": "",
+          "context": "10 分、11 籃板，完成雙十（有 2 項數據達到至少 10）。",
+          "start": 649,
+          "end": 650
+        },
+        {
+          "number": "10",
+          "status": "found",
+          "reason": "",
+          "context": "，完成雙十（有 2 項數據達到至少 10）。",
+          "start": 659,
+          "end": 661
+        },
+        {
+          "number": "29",
+          "status": "confirmed",
+          "reason": "",
+          "context": "Zion Williamson 的 29 分最突出，他的罰球（站上罰",
+          "start": 713,
+          "end": 715
+        },
+        {
+          "number": "1",
+          "status": "review",
+          "reason": "Zion Williamson 的得分是 29",
+          "context": "，他的罰球（站上罰球線、每次命中得 1 分）14 罰 12 中，是",
+          "start": 738,
+          "end": 739
+        },
+        {
+          "number": "14",
+          "status": "confirmed",
+          "reason": "",
+          "context": "球（站上罰球線、每次命中得 1 分）14 罰 12 中，是球隊重要的",
+          "start": 742,
+          "end": 744
+        },
+        {
+          "number": "12",
+          "status": "confirmed",
+          "reason": "",
+          "context": "球線、每次命中得 1 分）14 罰 12 中，是球隊重要的得分來源，",
+          "start": 747,
+          "end": 749
+        },
+        {
+          "number": "59",
+          "status": "confirmed",
+          "reason": "",
+          "context": "球員拿到的分數）其實相當接近：籃網 59 分、鵜鶘 57 分。",
+          "start": 815,
+          "end": 817
+        },
+        {
+          "number": "57",
+          "status": "confirmed",
+          "reason": "",
+          "context": "其實相當接近：籃網 59 分、鵜鶘 57 分。",
+          "start": 823,
+          "end": 825
+        }
+      ]
+    }
+  },
+  "cost_usd": 0.035686
+}

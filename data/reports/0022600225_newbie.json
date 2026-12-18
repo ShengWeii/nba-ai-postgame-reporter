@@ -1,0 +1,222 @@
+{
+  "game_id": "0022600225",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:37:14+00:00",
+  "text": "# 火箭靠開局與效率守住優勢，勇士追趕仍以 108 比 115 落敗\n\n## 賽事總結\n休士頓火箭以 115 比 108 擊敗金州勇士。這場球的重點，是火箭先建立優勢，再守住勇士的追趕，全場沒有出現領先易手。\n\n火箭在第 1 節就取得 15 分領先，成為整場的重要本錢。勇士第 2 節回穩，半場結束追到只落後 5 分，但下半場未能反超。對新手來說，這場很適合觀察：開局拉開的距離，如何影響後續追分壓力。\n\n## 勝負關鍵\n1. **火箭投得更有效率。**投籃命中率（投進球數占出手次數的比例）方面，火箭是 50.6%，勇士為 40.9%。從數據來看，火箭更能把出手機會換成得分，這是守住優勢的重要支撐。\n\n2. **火箭在籃框附近取得更多分數。**禁區得分（在籃框附近的禁區範圍內拿到的分數）方面，火箭拿下 50 分，勇士是 34 分。火箭並非只靠外線，而是在靠近籃框的區域建立明顯優勢。\n\n3. **火箭快攻產量更高。**快攻得分（攻守轉換時，趁對手防守尚未站穩拿到的分數）方面，火箭有 19 分，勇士只有 7 分。這項優勢，讓火箭多了快速取分的管道。\n\n## 關鍵球員\n火箭的 Alperen Sengun 貢獻 19 分、13 籃板與 9 助攻（傳球直接幫助隊友得分的次數）。他不只自己拿分，也能保護球權落點、串聯隊友，表現相當全面。\n\n火箭的 Fred VanVleet 拿下 18 分、6 助攻，而且失誤（因掉球、違例等失去進攻球權）為 0 次。能協助隊友得分，又不輕易送掉球權，是很實在的貢獻。\n\n勇士則由 Yaxel Lendeborg 的 25 分、10 籃板撐起表現，Brandin Podziemski 也攻下 22 分。這是勇士追分的重要火力，但仍不足以扭轉結果。\n\n## 數據亮點\n勇士的替補得分（非先發球員拿到的分數）達 49 分，火箭是 25 分。勇士板凳提供了明顯支援，也提醒我們，輸球不代表每個環節都處於劣勢。\n\n勇士另有 16 個進攻籃板（己方投籃未進後，再搶回的籃板），火箭為 9 個。勇士爭取到更多重新進攻的機會，只是整體投籃效率仍落後。\n\n## 結語\n這場比賽，勇士有追分火力，也有替補與籃板優勢；火箭則靠更好的投籃效率、禁區產量與快攻得分，把開局建立的領先守到最後。看懂雙方各自做得好的地方，比只看最終比分更有意思。",
+  "check": {
+    "total": 25,
+    "confirmed": 24,
+    "found": 1,
+    "review": 0,
+    "items": [
+      {
+        "number": "108",
+        "status": "confirmed",
+        "reason": "",
+        "context": "靠開局與效率守住優勢，勇士追趕仍以 108 比 115 落敗",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "number": "115",
+        "status": "confirmed",
+        "reason": "",
+        "context": "守住優勢，勇士追趕仍以 108 比 115 落敗",
+        "start": 28,
+        "end": 31
+      },
+      {
+        "number": "115",
+        "status": "confirmed",
+        "reason": "",
+        "context": "休士頓火箭以 115 比 108 擊敗金州勇士。",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "number": "108",
+        "status": "confirmed",
+        "reason": "",
+        "context": "休士頓火箭以 115 比 108 擊敗金州勇士。",
+        "start": 57,
+        "end": 60
+      },
+      {
+        "number": "15",
+        "status": "found",
+        "reason": "",
+        "context": "火箭在第 1 節就取得 15 分領先，成為整場的重要本錢",
+        "start": 118,
+        "end": 120
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "第 2 節回穩，半場結束追到只落後 5 分，但下半場未能反超。",
+        "start": 155,
+        "end": 156
+      },
+      {
+        "number": "50.6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "球數占出手次數的比例）方面，火箭是 50.6%，勇士為 40.9%。",
+        "start": 253,
+        "end": 257
+      },
+      {
+        "number": "40.9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）方面，火箭是 50.6%，勇士為 40.9%。",
+        "start": 263,
+        "end": 267
+      },
+      {
+        "number": "50",
+        "status": "confirmed",
+        "reason": "",
+        "context": "區範圍內拿到的分數）方面，火箭拿下 50 分，勇士是 34 分。",
+        "start": 354,
+        "end": 356
+      },
+      {
+        "number": "34",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）方面，火箭拿下 50 分，勇士是 34 分。",
+        "start": 363,
+        "end": 365
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "守尚未站穩拿到的分數）方面，火箭有 19 分，勇士只有 7 分。",
+        "start": 445,
+        "end": 447
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "）方面，火箭有 19 分，勇士只有 7 分。",
+        "start": 455,
+        "end": 456
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Alperen Sengun 貢獻 19 分、13 籃板與 9 助攻",
+        "start": 509,
+        "end": 511
+      },
+      {
+        "number": "13",
+        "status": "confirmed",
+        "reason": "",
+        "context": "en Sengun 貢獻 19 分、13 籃板與 9 助攻（傳球直接",
+        "start": 514,
+        "end": 516
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "un 貢獻 19 分、13 籃板與 9 助攻（傳球直接幫助隊友得分",
+        "start": 521,
+        "end": 522
+      },
+      {
+        "number": "18",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Fred VanVleet 拿下 18 分、6 助攻，而且失誤（因",
+        "start": 593,
+        "end": 595
+      },
+      {
+        "number": "6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "VanVleet 拿下 18 分、6 助攻，而且失誤（因掉球、違",
+        "start": 598,
+        "end": 599
+      },
+      {
+        "number": "0",
+        "status": "confirmed",
+        "reason": "",
+        "context": "誤（因掉球、違例等失去進攻球權）為 0 次。",
+        "start": 624,
+        "end": 625
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Yaxel Lendeborg 的 25 分、10 籃板撐起表現，B",
+        "start": 678,
+        "end": 680
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Lendeborg 的 25 分、10 籃板撐起表現，Brandi",
+        "start": 683,
+        "end": 685
+      },
+      {
+        "number": "22",
+        "status": "confirmed",
+        "reason": "",
+        "context": "in Podziemski 也攻下 22 分。",
+        "start": 716,
+        "end": 718
+      },
+      {
+        "number": "49",
+        "status": "confirmed",
+        "reason": "",
+        "context": "替補得分（非先發球員拿到的分數）達 49 分，火箭是 25 分。",
+        "start": 774,
+        "end": 776
+      },
+      {
+        "number": "25",
+        "status": "confirmed",
+        "reason": "",
+        "context": "員拿到的分數）達 49 分，火箭是 25 分。",
+        "start": 783,
+        "end": 785
+      },
+      {
+        "number": "16",
+        "status": "confirmed",
+        "reason": "",
+        "context": "勇士另有 16 個進攻籃板（己方投籃未進後",
+        "start": 828,
+        "end": 830
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投籃未進後，再搶回的籃板），火箭為 9 個。",
+        "start": 857,
+        "end": 858
+      }
+    ]
+  },
+  "usage": {
+    "input": 3938,
+    "output": 891
+  },
+  "draft": null,
+  "cost_usd": 0.016786
+}

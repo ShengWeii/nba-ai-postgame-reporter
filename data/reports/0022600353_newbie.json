@@ -1,0 +1,286 @@
+{
+  "game_id": "0022600353",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:38:12+00:00",
+  "text": "# 快艇領先24分仍遭逆轉，Wembanyama轟46分帶馬刺延長賽勝出\n\n## 賽事總結\n\n聖安東尼奧馬刺以111比106擊敗洛杉磯快艇。快艇最多領先24分，馬刺卻逐步追回，最後在延長賽（正規時間打平後的加賽）完成逆轉。\n\n快艇第1節就取得21分優勢，半場仍領先18分。不過，馬刺第3節贏回11分，讓比賽重新有了懸念。快艇的開局確實漂亮，卻沒能把優勢守到最後。\n\n## 勝負關鍵\n\n1. **馬刺後段持續追分**  \n   馬刺第4節拿27分，快艇只有20分，雙方以97比97進入延長賽。到了加賽，馬刺再以14比9勝出；這場逆轉不是只靠某節爆發，而是後段持續取得得分優勢。\n\n2. **快攻帶來明顯差距**  \n   快攻得分（趁對手防守尚未站穩時迅速進攻拿到的分數），馬刺有23分，快艇只有8分。馬刺在這項多拿15分，是比投籃準度更值得注意的優勢。\n\n3. **快艇失誤付出代價**  \n   快艇有19次失誤（進攻時丟掉球權），馬刺則有15次。馬刺拿到23分失誤轉換得分（利用對手失誤後的進攻取得分數），顯示馬刺有把額外機會換成得分。\n\n## 關鍵球員\n\nVictor Wembanyama是馬刺最重要的支柱，拿下46分、15籃板（搶下未投進的球），另有8助攻（傳球直接幫助隊友得分）。他的貢獻不只自己得分，也涵蓋搶球與串聯進攻。\n\nJa'Kobi Gillespie拿下17分，三分球（在三分線外投進可得3分）7投5中，提供馬刺重要火力。他不是全隊得分最高的人，卻是這場不能忽略的幫手。\n\n快艇方面，Darius Garland得到28分，但也發生8次失誤。他是快艇主要得分來源，球權流失卻也是檢視這場敗仗時的重要數據。\n\n## 數據亮點\n\n快艇投籃命中率（出手後投進的比例）為47.7%，高於馬刺的45.6%。從數據來看，投得比較準，不代表就能贏球；能否取得並把握其他得分機會，同樣重要。\n\n馬刺二次進攻得分（投籃沒進後重新搶到球，再進攻拿到的分數）有8分，快艇只有2分。這也是馬刺除了直接投籃之外，累積優勢的地方。\n\n## 結語\n\n這場比賽提醒新手球迷：大幅領先不等於勝券在握。快艇有強勢開局與較高命中率，馬刺則靠Wembanyama的全面表現，以及快攻和額外進攻機會，把比賽追回來。比起只看誰投得準，留意球權如何被利用，更能看懂這場逆轉。",
+  "check": {
+    "total": 33,
+    "confirmed": 27,
+    "found": 3,
+    "review": 3,
+    "items": [
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# 快艇領先24分仍遭逆轉，Wembanya",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "4分仍遭逆轉，Wembanyama轟46分帶馬刺延長賽勝出",
+        "start": 25,
+        "end": 27
+      },
+      {
+        "number": "111",
+        "status": "confirmed",
+        "reason": "",
+        "context": "聖安東尼奧馬刺以111比106擊敗洛杉磯快艇。",
+        "start": 55,
+        "end": 58
+      },
+      {
+        "number": "106",
+        "status": "confirmed",
+        "reason": "",
+        "context": "聖安東尼奧馬刺以111比106擊敗洛杉磯快艇。",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "number": "24",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇最多領先24分，馬刺卻逐步追回，最後在延",
+        "start": 76,
+        "end": 78
+      },
+      {
+        "number": "21",
+        "status": "found",
+        "reason": "",
+        "context": "快艇第1節就取得21分優勢，半場仍領先18分。",
+        "start": 121,
+        "end": 123
+      },
+      {
+        "number": "18",
+        "status": "found",
+        "reason": "",
+        "context": "艇第1節就取得21分優勢，半場仍領先18分。",
+        "start": 132,
+        "end": 134
+      },
+      {
+        "number": "11",
+        "status": "found",
+        "reason": "",
+        "context": "不過，馬刺第3節贏回11分，讓比賽重新有了懸念。",
+        "start": 146,
+        "end": 148
+      },
+      {
+        "number": "27",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺第4節拿27分，快艇只有20分，雙方以9",
+        "start": 219,
+        "end": 221
+      },
+      {
+        "number": "20",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺第4節拿27分，快艇只有20分，雙方以97比97進入延長",
+        "start": 227,
+        "end": 229
+      },
+      {
+        "number": "97",
+        "status": "confirmed",
+        "reason": "",
+        "context": "4節拿27分，快艇只有20分，雙方以97比97進入延長賽。",
+        "start": 234,
+        "end": 236
+      },
+      {
+        "number": "97",
+        "status": "confirmed",
+        "reason": "",
+        "context": "27分，快艇只有20分，雙方以97比97進入延長賽。",
+        "start": 237,
+        "end": 239
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "到了加賽，馬刺再以14比9勝出；",
+        "start": 254,
+        "end": 256
+      },
+      {
+        "number": "9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "到了加賽，馬刺再以14比9勝出；",
+        "start": 257,
+        "end": 258
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "未站穩時迅速進攻拿到的分數），馬刺有23分，快艇只有8分。",
+        "start": 339,
+        "end": 341
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "拿到的分數），馬刺有23分，快艇只有8分。",
+        "start": 347,
+        "end": 348
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺在這項多拿15分，是比投籃準度更值得注意的",
+        "start": 357,
+        "end": 359
+      },
+      {
+        "number": "19",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇有19次失誤（進攻時丟掉球權），馬",
+        "start": 402,
+        "end": 404
+      },
+      {
+        "number": "15",
+        "status": "confirmed",
+        "reason": "",
+        "context": "9次失誤（進攻時丟掉球權），馬刺則有15次。",
+        "start": 421,
+        "end": 423
+      },
+      {
+        "number": "23",
+        "status": "confirmed",
+        "reason": "",
+        "context": "馬刺拿到23分失誤轉換得分（利用對手失誤",
+        "start": 429,
+        "end": 431
+      },
+      {
+        "number": "46",
+        "status": "confirmed",
+        "reason": "",
+        "context": "anyama是馬刺最重要的支柱，拿下46分、15籃板（搶下未投進的球",
+        "start": 510,
+        "end": 512
+      },
+      {
+        "number": "15",
+        "status": "review",
+        "reason": "馬刺的籃板是 46",
+        "context": "ma是馬刺最重要的支柱，拿下46分、15籃板（搶下未投進的球），另有",
+        "start": 514,
+        "end": 516
+      },
+      {
+        "number": "8",
+        "status": "review",
+        "reason": "馬刺的助攻是 25",
+        "context": "分、15籃板（搶下未投進的球），另有8助攻（傳球直接幫助隊友得分）",
+        "start": 530,
+        "end": 531
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "a'Kobi Gillespie拿下17分，三分球（在三分線外投進可",
+        "start": 589,
+        "end": 591
+      },
+      {
+        "number": "3",
+        "status": "review",
+        "reason": "Ja'Kobi Gillespie 的得分是 17",
+        "context": "下17分，三分球（在三分線外投進可得3分）7投5中，提供馬刺重要火",
+        "start": 606,
+        "end": 607
+      },
+      {
+        "number": "7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "分，三分球（在三分線外投進可得3分）7投5中，提供馬刺重要火力。",
+        "start": 609,
+        "end": 610
+      },
+      {
+        "number": "5",
+        "status": "confirmed",
+        "reason": "",
+        "context": "三分球（在三分線外投進可得3分）7投5中，提供馬刺重要火力。",
+        "start": 611,
+        "end": 612
+      },
+      {
+        "number": "28",
+        "status": "confirmed",
+        "reason": "",
+        "context": "面，Darius Garland得到28分，但也發生8次失誤。",
+        "start": 670,
+        "end": 672
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Garland得到28分，但也發生8次失誤。",
+        "start": 678,
+        "end": 679
+      },
+      {
+        "number": "47.7",
+        "status": "confirmed",
+        "reason": "",
+        "context": "快艇投籃命中率（出手後投進的比例）為47.7%，高於馬刺的45.6%。",
+        "start": 743,
+        "end": 747
+      },
+      {
+        "number": "45.6",
+        "status": "confirmed",
+        "reason": "",
+        "context": "投進的比例）為47.7%，高於馬刺的45.6%。",
+        "start": 754,
+        "end": 758
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "進後重新搶到球，再進攻拿到的分數）有8分，快艇只有2分。",
+        "start": 831,
+        "end": 832
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "，再進攻拿到的分數）有8分，快艇只有2分。",
+        "start": 838,
+        "end": 839
+      }
+    ]
+  },
+  "usage": {
+    "input": 8410,
+    "output": 1769
+  },
+  "draft": null,
+  "cost_usd": 0.03451
+}

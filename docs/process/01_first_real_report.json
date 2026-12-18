@@ -1,0 +1,198 @@
+{
+  "game_id": "0022500266",
+  "style": "newbie",
+  "prompt_version": "v3",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-12-14T15:28:28+00:00",
+  "text": "# Maxey 轟 54 分領軍，76人靠延長賽與額外得分機會擊敗公鹿\n\n## 賽事總結\n\n費城76人以 123 比 114 擊敗密爾瓦基公鹿，但這場勝利並不輕鬆。雙方有 12 次領先易手，比分反覆拉鋸，最後得靠延長賽（正規時間打平後，加打的比賽時間）分出勝負。\n\n76人開局占上風，公鹿則在第2節贏了 15 分，把局勢翻過來。到了第4節結束，76人與公鹿同為 106 分，誰都還有機會。\n\n## 勝負關鍵\n\n1. **延長賽得分決定結果**  \n   76人在延長賽拿下 17 分，公鹿只有 8 分。從數據來看，76人在這段時間的得分表現，就是最後勝出的直接關鍵；但資料沒有提供個別進球過程，不能進一步判定靠的是哪種打法。\n\n2. **投不進之後，76人還能補分**  \n   二次進攻得分（投籃沒進後，搶回球權再進攻取得的分數）方面，76人有 11 分，公鹿只有 2 分。這代表投籃失手不一定讓76人的攻勢結束，額外拿到的分數，也補上部分投籃效率的不足。\n\n3. **同樣失誤，換回的分數不同**  \n   雙方各有 14 次失誤，但失誤轉換得分（利用對手失誤取得球權後拿到的分數），76人比公鹿多 9 分。重點不只在對手犯多少錯，也在自己能否把機會變成分數。\n\n## 關鍵球員\n\nTyrese Maxey 是76人的得分核心，拿下 54 分，另有 9 次助攻（傳球直接幫助隊友進球的紀錄）。他不只自己得分，也能替隊友創造進球機會，進攻貢獻相當全面。\n\n公鹿則由 Ryan Rollins 繳出 32 分、14 次助攻。他同時承擔得分與串聯隊友的工作，是公鹿能與76人持續抗衡的重要支柱。\n\n76人的 Paul George 補上 21 分，Quentin Grimes 也有 14 分。Maxey 表現突出之外，這些得分支援同樣值得注意。\n\n## 數據亮點\n\n公鹿的投籃命中率（出手中成功進球的比例）為 48.9%，高於76人的 43.3%。但命中率較高不保證贏球，還要看球隊是否掌握其他得分來源。\n\n罰球方面，76人命中 21 球，公鹿命中 10 球。這是76人在投籃效率較低的情況下，仍能累積分數的重要來源。\n\n## 結語\n\n這場比賽可以用「把機會換成分數」來理解。76人有 Maxey 的大量得分，也在二次進攻、利用失誤得分與延長賽表現上占優。公鹿雖然投得更準，仍沒能把這項優勢變成勝利。",
+  "check": {
+    "total": 22,
+    "confirmed": 15,
+    "found": 5,
+    "review": 2,
+    "items": [
+      {
+        "number": "54",
+        "status": "confirmed",
+        "reason": "",
+        "context": "# Maxey 轟 54 分領軍，76人靠延長賽與額",
+        "start": 10,
+        "end": 12
+      },
+      {
+        "number": "123",
+        "status": "confirmed",
+        "reason": "",
+        "context": "費城76人以 123 比 114 擊敗密爾瓦基公",
+        "start": 53,
+        "end": 56
+      },
+      {
+        "number": "114",
+        "status": "found",
+        "reason": "",
+        "context": "費城76人以 123 比 114 擊敗密爾瓦基公鹿，但這場勝",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "number": "12",
+        "status": "found",
+        "reason": "",
+        "context": "雙方有 12 次領先易手，比分反覆拉鋸，",
+        "start": 86,
+        "end": 88
+      },
+      {
+        "number": "15",
+        "status": "found",
+        "reason": "",
+        "context": "6人開局占上風，公鹿則在第2節贏了 15 分，把局勢翻過來。",
+        "start": 152,
+        "end": 154
+      },
+      {
+        "number": "106",
+        "status": "confirmed",
+        "reason": "",
+        "context": "到了第4節結束，76人與公鹿同為 106 分，誰都還有機會。",
+        "start": 181,
+        "end": 184
+      },
+      {
+        "number": "17",
+        "status": "confirmed",
+        "reason": "",
+        "context": "76人在延長賽拿下 17 分，公鹿只有 8 分。",
+        "start": 237,
+        "end": 239
+      },
+      {
+        "number": "8",
+        "status": "confirmed",
+        "reason": "",
+        "context": "人在延長賽拿下 17 分，公鹿只有 8 分。",
+        "start": 247,
+        "end": 248
+      },
+      {
+        "number": "11",
+        "status": "confirmed",
+        "reason": "",
+        "context": "權再進攻取得的分數）方面，76人有 11 分，公鹿只有 2 分。",
+        "start": 374,
+        "end": 376
+      },
+      {
+        "number": "2",
+        "status": "confirmed",
+        "reason": "",
+        "context": "方面，76人有 11 分，公鹿只有 2 分。",
+        "start": 384,
+        "end": 385
+      },
+      {
+        "number": "14",
+        "status": "found",
+        "reason": "",
+        "context": "雙方各有 14 次失誤，但失誤轉換得分（利",
+        "start": 461,
+        "end": 463
+      },
+      {
+        "number": "9",
+        "status": "found",
+        "reason": "",
+        "context": "球權後拿到的分數），76人比公鹿多 9 分。",
+        "start": 502,
+        "end": 503
+      },
+      {
+        "number": "54",
+        "status": "review",
+        "reason": "數據中找不到這個數字",
+        "context": "axey 是76人的得分核心，拿下 54 分，另有 9 次助攻（傳球",
+        "start": 569,
+        "end": 571
+      },
+      {
+        "number": "9",
+        "status": "review",
+        "reason": "76人的助攻是 30",
+        "context": "人的得分核心，拿下 54 分，另有 9 次助攻（傳球直接幫助隊友進",
+        "start": 577,
+        "end": 578
+      },
+      {
+        "number": "32",
+        "status": "confirmed",
+        "reason": "",
+        "context": "由 Ryan Rollins 繳出 32 分、14 次助攻。",
+        "start": 650,
+        "end": 652
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "n Rollins 繳出 32 分、14 次助攻。",
+        "start": 655,
+        "end": 657
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "人的 Paul George 補上 21 分，Quentin Gri",
+        "start": 718,
+        "end": 720
+      },
+      {
+        "number": "14",
+        "status": "confirmed",
+        "reason": "",
+        "context": "Quentin Grimes 也有 14 分。",
+        "start": 741,
+        "end": 743
+      },
+      {
+        "number": "48.9",
+        "status": "confirmed",
+        "reason": "",
+        "context": "籃命中率（出手中成功進球的比例）為 48.9%，高於76人的 43.3%",
+        "start": 805,
+        "end": 809
+      },
+      {
+        "number": "43.3",
+        "status": "confirmed",
+        "reason": "",
+        "context": "比例）為 48.9%，高於76人的 43.3%。",
+        "start": 818,
+        "end": 822
+      },
+      {
+        "number": "21",
+        "status": "confirmed",
+        "reason": "",
+        "context": "罰球方面，76人命中 21 球，公鹿命中 10 球。",
+        "start": 865,
+        "end": 867
+      },
+      {
+        "number": "10",
+        "status": "confirmed",
+        "reason": "",
+        "context": "面，76人命中 21 球，公鹿命中 10 球。",
+        "start": 875,
+        "end": 877
+      }
+    ]
+  },
+  "usage": {
+    "input": 7776,
+    "output": 1682
+  },
+  "draft": null,
+  "cost_usd": 0.032372
+}
